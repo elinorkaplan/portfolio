@@ -25,7 +25,7 @@ and compares the results against the provided R-134a baseline.
 | Evaporator temperature | 5 °C |
 | Condenser temperature | 50 °C |
 | Compressor isentropic efficiency | 0.75 |
-
+R-1234yf properties are taken exclusively from the provided MAE 2210 property tables.
 ## Assumptions
 
 - Saturated vapor enters the compressor.
@@ -33,8 +33,6 @@ and compares the results against the provided R-134a baseline.
 - Expansion through the valve is isenthalpic (h₄ = h₃).
 - Pressure losses are negligible.
 - Steady-state operation.
-
-R-1234yf properties are taken exclusively from the provided MAE 2210 property tables.
 
 | Part A | Part B | Part C | Part D |
 |---|---|---|---|
