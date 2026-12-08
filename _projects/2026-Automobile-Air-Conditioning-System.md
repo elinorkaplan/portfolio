@@ -71,15 +71,6 @@ Compression is first treated as ideal (state 2s), then corrected for the 0.75 ef
 
 ## C. Cycle performance
 
-| Quantity | Result | How |
-|---|---|---|
-| Refrigeration effect | 96.67 kJ/kg | h1 − h4 |
-| Mass flow rate | 0.06724 kg/s | 6.50 / 96.67 |
-| Compressor power | 1.98 kW | ṁ (h2 − h1) |
-| COP | 3.29 | 6.50 / 1.98 |
-| Condenser heat rejection | 8.48 kW | 6.50 + 1.98 |
-| Inlet volumetric flow | 11.68 m³/h | ṁ v1 |
-
 <details>
 <summary>Handwritten work</summary>
 <img src="{{ '/assets/images/3-system-performance.png' | relative_url }}" alt="Handwritten calculation of cycle performance" style="max-width:100%;">
