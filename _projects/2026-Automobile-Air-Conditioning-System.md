@@ -60,3 +60,13 @@ R-1234yf properties are taken exclusively from the provided MAE 2210 property ta
 | Specific volume | m³/kg |
 | Mass flow rate | kg/s |
 | Power / heat transfer | kW |
+
+Analysis of an automotive vapor-compression refrigeration cycle using R-1234yf as a replacement for R-134a, compared against the provided R-134a baseline. Properties are taken exclusively from the provided MAE 2210 property tables.
+
+**Given:** 6.50 kW capacity · 5 °C evaporator · 50 °C condenser · 0.75 compressor isentropic efficiency
+
+**Assumptions:** saturated vapor enters the compressor · saturated liquid exits the condenser · isenthalpic expansion (h₄ = h₃) · negligible pressure losses · steady state
+
+**Analysis:** (A) operating pressures and pressure ratio · (B) state properties · (C) cycle performance · (D) comparison with R-134a
+
+**Units:** bar, °C, kJ/kg, kJ/(kg·K), m³/kg, kg/s, kW
