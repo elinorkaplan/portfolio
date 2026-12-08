@@ -17,21 +17,14 @@ R-1234yf as a replacement refrigerant for R-134a. Here I calculate
 operating pressures, refrigerant state properties, cycle performance,
 and compare the results against the provided R-134a baseline.
 
-## Given
-| Parameter | Value |
-|---|---|
-| Refrigeration capacity | 6.50 kW |
-| Evaporator temperature | 5 °C |
-| Condenser temperature | 50 °C |
-| Compressor isentropic efficiency | 0.75 |
-R-1234yf properties are taken from the provided MAE 2210 property tables
 
-## Assumptions
-- Saturated vapor enters the compressor.
-- Saturated liquid exits the condenser.
-- Expansion through the valve is isenthalpic (h₄ = h₃).
-- Pressure losses are negligible.
-- Steady-state operation.
+| Refrigeration capacity | Evaporator temperature | Condenser temperature | Compressor isentropic efficiency |
+|---|---|---|---|
+| 6.50 kW | 5 °C | 50 °C | 0.75 |
+
+| Compressor inlet | Condenser outlet | Expansion valve | Pressure | Operation |
+|---|---|---|---|---|
+| Saturated vapor | Saturated liquid | Isenthalpic (h₄ = h₃) | No losses | Steady state |
 
 | Part A | Part B | Part C | Part D |
 |---|---|---|---|
