@@ -15,7 +15,7 @@ Description
 Tasked to analyze an automotive vapor-compression refrigeration cycle using
 R-1234yf as a replacement refrigerant for R-134a. Here I calculate
 operating pressures, refrigerant state properties, cycle performance,
-and compares the results against the provided R-134a baseline.
+and compare the results against the provided R-134a baseline.
 
 ## Given
 | Parameter | Value |
@@ -38,3 +38,6 @@ R-1234yf properties are taken from the provided MAE 2210 property tables
 | Operating pressures and pressure ratio | State properties | Cycle performance | Comparison with R-134a |
 
 **Units:** bar, °C, kJ/kg, kJ/(kg·K), m³/kg, kg/s, kW
+
+
+
