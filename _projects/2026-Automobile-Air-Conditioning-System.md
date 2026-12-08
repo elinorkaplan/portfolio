@@ -1,9 +1,9 @@
 ---
 layout: project
 title: Automobile Air-Conditioning System
-description: MAE 2210, R-134a Baseline and Conversion to R-1234yf
+description: R-134a Baseline and Conversion to R-1234yf
 technologies:
-  - SolidWorks
+  - MAE 2210: Thermodynamics
   - Machining
 featured: false   # change to true to always show this project on your home page
 image: /assets/images/spaceship-design.jpg
