@@ -1,12 +1,12 @@
 ---
 layout: project
 title: Pedestrian Truss Bridge Design
-description: Class project with Graphs
+description: 12 m Truss Design for Minimum Weight at a FOS of 2.0
 technologies:
-  - MATLAB
-  - Python
+  - Method of Joints
+  - Material Analysis
 featured: false   # change to true to always show this project on your home page
-image: /assets/images/function-graph.png
+image: /assets/images/truss-header
 imagealt: Line plot titled "Analysis of Standard Functions" showing sin(x), cos(x) and 0.1*tan(x) for x from 0 to 10
 ---
 
