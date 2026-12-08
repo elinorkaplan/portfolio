@@ -40,6 +40,7 @@ Givens and Assumptions
 
 Saturation pressures at 5 °C and 50 °C set the evaporator and condenser pressures.
 
+
 <img src="{{ '/assets/images/1-determining-pressures.png' | relative_url }}" alt="Handwritten calculation of operating pressures and pressure ratio" style="max-width:100%;">
 
 <p style="font-size:0.85rem; font-style:italic; color:#888; margin-top:0.4rem;">Evaporator 3.73 bar · condenser 13.02 bar · pressure ratio 13.02 / 3.73 = 3.49.</p>
@@ -48,7 +49,7 @@ Saturation pressures at 5 °C and 50 °C set the evaporator and condenser pressu
 
 Compression is first treated as ideal (state 2s), then corrected for the 0.75 efficiency to get the real outlet (state 2).
 
-<img src="{{ '/assets/images/2-determining-thermodynamic-states.png' | relative_url }}" alt="Handwritten calculation of the four thermodynamic states" style="max-width:100%;">
+<img src="{{ '/assets/images/4-analysing-conversion.png' | relative_url }}" alt="Handwritten calculation of the four thermodynamic states" style="max-width:100%;">
 
 <img src="{{ '/assets/images/5-refrigerant-state-properties.png' | relative_url }}" alt="Table of R-1234yf state properties for states 1 through 4" style="max-width:75%; margin-top:1rem;">
 
@@ -60,7 +61,7 @@ Compression is first treated as ideal (state 2s), then corrected for the 0.75 ef
 
 ## D. Comparison with R-134a
 
-<img src="{{ '/assets/images/4-analysing-conversion.png' | relative_url }}" alt="Handwritten percent-change calculations for the conversion" style="max-width:100%;">
+<img src="{{ '/assets/images/2-determining-thermodynamic-states.png' | relative_url }}" alt="Handwritten percent-change calculations for the conversion" style="max-width:100%;">
 
 <img src="{{ '/assets/images/6-comparison-table.png' | relative_url }}" alt="Comparison table of R-1234yf versus R-134a" style="max-width:75%; margin-top:1rem;">
 
