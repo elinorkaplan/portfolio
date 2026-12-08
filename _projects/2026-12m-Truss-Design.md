@@ -12,7 +12,6 @@ imagealt: Line plot titled "Analysis of Standard Functions" showing sin(x), cos(
 
 Design Requirements
 -----------
-<img src="..." alt="..." style="max-width:100%;">
 
 | Bridge span | Truss height | Bridge width | Maximum vertical load |
 |---|---|---|---|
