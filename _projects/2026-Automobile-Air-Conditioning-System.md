@@ -6,7 +6,7 @@ technologies:
   - "MAE 2210: Thermodynamics"
   - Coolant Comparison
 featured: false   # change to true to always show this project on your home page
-image: /assets/images/thermo-header.png
+image: /assets/images/HeaderPhoto.png
 imagealt: 
 ---
 
