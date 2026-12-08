@@ -17,7 +17,8 @@ R-1234yf as a replacement refrigerant for R-134a. Here I calculate
 operating pressures, refrigerant state properties, cycle performance,
 and compare the results against the provided R-134a baseline.
 
-| Given and Assumptions |
+
+**Givens and Assumptions**
 
 | Refrigeration capacity | Evaporator temperature | Condenser temperature | Compressor isentropic efficiency |
 |---|---|---|---|
@@ -31,16 +32,21 @@ and compare the results against the provided R-134a baseline.
 |---|---|---|---|
 | Operating pressures and pressure ratio | State properties | Cycle performance | Comparison with R-134a |
 
-**Units:** bar, °C, kJ/kg, kJ/(kg·K), m³/kg, kg/s, kW
+**Properties:** R-1234yf values come only from the MAE 2210 property tables.
 
+**Units:** bar, °C, kJ/kg, kJ/(kg·K), m³/kg, kg/s, kW
 
 ## A. Operating pressures
 
+Saturation pressures at 5 °C and 50 °C set the evaporator and condenser pressures.
+
 <img src="{{ '/assets/images/1-determining-pressures.png' | relative_url }}" alt="Handwritten calculation of operating pressures and pressure ratio" style="max-width:100%;">
 
-<p style="font-size:0.85rem; font-style:italic; color:#888; margin-top:0.4rem;">Evaporator 3.73 bar and condenser 13.02 bar, from the saturation pressures at 5 °C and 50 °C. Pressure ratio = 13.02 / 3.73 = 3.49.</p>
+<p style="font-size:0.85rem; font-style:italic; color:#888; margin-top:0.4rem;">Evaporator 3.73 bar · condenser 13.02 bar · pressure ratio 13.02 / 3.73 = 3.49.</p>
 
 ## B. State properties
+
+Compression is first treated as ideal (state 2s), then corrected for the 0.75 efficiency to get the real outlet (state 2).
 
 <img src="{{ '/assets/images/2-determining-thermodynamic-states.png' | relative_url }}" alt="Handwritten calculation of the four thermodynamic states" style="max-width:100%;">
 
@@ -58,7 +64,7 @@ and compare the results against the provided R-134a baseline.
 
 <img src="{{ '/assets/images/6-comparison-table.png' | relative_url }}" alt="Comparison table of R-1234yf versus R-134a" style="max-width:75%; margin-top:1rem;">
 
-## Comprehensive Analysis
+## Analysis
 
 - Pressures stay close to R-134a, so the same operating range works.
 - Mass flow (+33.65%) and inlet volume flow (+14.58%) both go up, so the compressor needs about 15% more displacement.
