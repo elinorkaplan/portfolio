@@ -1,6 +1,6 @@
 ---
 layout: project
-title: Analysis of Functions
+title: Pedestrian Truss Bridge Design
 description: Class project with Graphs
 technologies:
   - MATLAB
