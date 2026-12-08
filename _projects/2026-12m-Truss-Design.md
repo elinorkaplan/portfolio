@@ -10,19 +10,6 @@ image: /assets/images/truss-header
 imagealt: Line plot titled "Analysis of Standard Functions" showing sin(x), cos(x) and 0.1*tan(x) for x from 0 to 10
 ---
 
-Design Requirements
------------
-
-| Bridge span | Truss height | Bridge width | Maximum vertical load |
-|---|---|---|---|
-| 12 m | 2.0–3.0 m | 2.0 m | 30 kN |
-
-| Minimum factor of safety | Maximum vertical deflection | Support conditions | Configuration |
-|---|---|---|---|
-| 2.0 | 25 mm | Pin and roller | Planar, pin-jointed truss |
-
-new
-----------------
 
 A lightweight pedestrian truss bridge across a narrow gorge in Ithaca. The design has to carry pedestrians safely while using as little material as possible.
 
@@ -47,11 +34,5 @@ A lightweight pedestrian truss bridge across a narrow gorge in Ithaca. The desig
 <p style="font-size:0.85rem; font-style:italic; color:#888; margin-top:0.4rem;">Deflection is checked with the unit-load (virtual work) method.</p>
 
 ## Contents
-
-| 1 | 2 | 3 | 4 | 5 |
-|---|---|---|---|---|
 | Executive summary and objectives | Initial sketches and truss geometry | Dimensioned drawing | Free-body diagrams | Member-force analysis |
-
-| 6 | 7 | 8 | 9 | 10 |
-|---|---|---|---|---|
 | Material and cross-section selection, stress analysis | Vertical deflection | Total mass | Comparison of design iterations | Final drawing and recommendations |
