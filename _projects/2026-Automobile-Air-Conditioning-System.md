@@ -30,7 +30,7 @@ Givens and Assumptions
 | Saturated vapor | Saturated liquid | Isenthalpic (h₄ = h₃) | No losses | Steady state |
 
 
-**Properties:** R-1234yf values come only from the MAE 2210 property tables.
+#**Properties:** R-1234yf values come only from the MAE 2210 property tables.
 
 **Units:** bar, °C, kJ/kg, kJ/(kg·K), m³/kg, kg/s, kW
 
