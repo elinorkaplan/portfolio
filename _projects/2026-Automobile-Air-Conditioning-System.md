@@ -85,7 +85,7 @@ Compression is first treated as ideal (state 2s), then corrected for the 0.75 ef
 <img src="{{ '/assets/images/4-analysing-conversion.png' | relative_url }}" alt="Handwritten percent-change calculations for the conversion" style="max-width:100%;">
 </details>
 
-## Analysis
+## Comprehensive Analysis
 
 - Pressures stay close to R-134a, so the same operating range works.
 - Mass flow (+33.65%) and inlet volume flow (+14.58%) both go up, so the compressor needs about 15% more displacement.
