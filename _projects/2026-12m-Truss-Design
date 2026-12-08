@@ -12,6 +12,8 @@ imagealt: Line plot titled "Analysis of Standard Functions" showing sin(x), cos(
 
 Design Requirements
 -----------
+<img src="..." alt="..." style="max-width:100%;">
+
 | Bridge span | Truss height | Bridge width | Maximum vertical load |
 |---|---|---|---|
 | 12 m | 2.0–3.0 m | 2.0 m | 30 kN |
@@ -19,3 +21,5 @@ Design Requirements
 | Minimum factor of safety | Maximum vertical deflection | Support conditions | Configuration |
 |---|---|---|---|
 | 2.0 | 25 mm | Pin and roller | Planar, pin-jointed truss |
+
+Next paragraph here.
