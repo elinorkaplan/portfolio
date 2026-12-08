@@ -17,8 +17,8 @@ Automotive Air-Conditioning System: R-134a to R-1234yf Conversion
 
 Description
 -----------
-Analysis of an automotive vapor-compression refrigeration cycle using
-R-1234yf as a replacement refrigerant for R-134a. The program calculates
+Tasked to analyze an automotive vapor-compression refrigeration cycle using
+R-1234yf as a replacement refrigerant for R-134a. Here I calculate
 operating pressures, refrigerant state properties, cycle performance,
 and compares the results against the provided R-134a baseline.
 
