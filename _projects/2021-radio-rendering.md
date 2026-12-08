@@ -1,7 +1,7 @@
 ---
 layout: project
-title: Automobile Air-Conditioning System
-description: MAE 2210, R-134a Baseline and Conversion to R-1234yf
+title: Radio Rendering
+description: 
 technologies:
   - Autodesk Fusion
 featured: false   # change to true to always show this project on your home page
