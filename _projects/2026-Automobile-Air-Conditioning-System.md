@@ -29,9 +29,6 @@ Givens and Assumptions
 |---|---|---|---|---|
 | Saturated vapor | Saturated liquid | Isenthalpic (h₄ = h₃) | No losses | Steady state |
 
-| Part A | Part B | Part C | Part D |
-|---|---|---|---|
-| Operating pressures and pressure ratio | State properties | Cycle performance | Comparison with R-134a |
 
 **Properties:** R-1234yf values come only from the MAE 2210 property tables.
 
