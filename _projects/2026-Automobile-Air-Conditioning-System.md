@@ -18,16 +18,15 @@ operating pressures, refrigerant state properties, cycle performance,
 and compares the results against the provided R-134a baseline.
 
 ## Given
-
-| Parameter | Value |
+|  | Value |
 |---|---|
 | Refrigeration capacity | 6.50 kW |
 | Evaporator temperature | 5 °C |
 | Condenser temperature | 50 °C |
 | Compressor isentropic efficiency | 0.75 |
 R-1234yf properties are taken from the provided MAE 2210 property tables
-## Assumptions
 
+## Assumptions
 - Saturated vapor enters the compressor.
 - Saturated liquid exits the condenser.
 - Expansion through the valve is isenthalpic (h₄ = h₃).
