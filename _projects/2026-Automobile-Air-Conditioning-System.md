@@ -61,7 +61,7 @@ Compression is first treated as ideal (state 2s), then corrected for the 0.75 ef
 
 <img src="{{ '/assets/images/2-determining-thermodynamic-states.png' | relative_url }}" alt="Handwritten percent-change calculations for the conversion" style="max-width:100%;">
 
-<img src="{{ '/assets/images/6-comparison-table.png' | relative_url }}" alt="Comparison table of R-1234yf versus R-134a" style="max-width:75%; margin-top:1rem;">
+<img src="{{ '/assets/images/Screenshot 2026-12-08 045417.png' | relative_url }}" alt="Comparison table of R-1234yf versus R-134a" style="max-width:75%; margin-top:1rem;">
 
 ## Analysis
 
