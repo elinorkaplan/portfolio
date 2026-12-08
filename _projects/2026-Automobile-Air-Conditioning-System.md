@@ -17,3 +17,49 @@ In 2021, NASA asked me to design a spaceship...Lorem ipsum dolor sit amet, conse
 
 Aenean tincidunt aliquam arcu, in euismod dui dapibus eu. In placerat, mi et ultrices consequat, quam ligula cursus mauris, in semper neque nibh at est. Maecenas hendrerit dignissim porta. Phasellus nec fringilla dolor. Etiam efficitur nisi sit amet velit pharetra feugiat. Etiam ultrices turpis at leo semper, eleifend scelerisque neque malesuada. Aliquam molestie congue rhoncus. Donec blandit neque dolor, nec tristique mi pretium ac. Mauris tincidunt ullamcorper magna, nec pellentesque mi sagittis quis.
 
+
+"""
+MAE 2210 – Homework #11
+Automotive Air-Conditioning System: R-134a to R-1234yf Conversion
+
+Description:
+Analysis of an automotive vapor-compression refrigeration cycle using
+R-1234yf as a replacement refrigerant for R-134a. The program calculates
+operating pressures, refrigerant state properties, cycle performance,
+and compares the results against the provided R-134a baseline.
+
+Given:
+    Refrigeration capacity:       6.50 kW
+    Evaporator temperature:       5 °C
+    Condenser temperature:        50 °C
+    Compressor isentropic efficiency: 0.75
+
+Assumptions:
+    - Saturated vapor enters the compressor.
+    - Saturated liquid exits the condenser.
+    - Expansion through the valve is isenthalpic (h4 = h3).
+    - Pressure losses are negligible.
+    - Steady-state operation.
+
+Property Data:
+    R-1234yf properties are taken exclusively from the
+    provided MAE 2210 property tables.
+
+Analysis:
+    Part A – Operating pressures and pressure ratio
+    Part B – Refrigerant state properties
+    Part C – Refrigeration cycle performance
+    Part D – Comparison with the R-134a baseline
+
+Units:
+    Pressure:       bar
+    Temperature:    °C
+    Enthalpy:       kJ/kg
+    Entropy:        kJ/(kg·K)
+    Specific volume: m³/kg
+    Mass flow rate: kg/s
+    Power and heat transfer: kW
+
+"""
+
+
