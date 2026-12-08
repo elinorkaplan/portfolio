@@ -18,9 +18,8 @@ operating pressures, refrigerant state properties, cycle performance,
 and compare the results against the provided R-134a baseline.
 
 
-
-
-**Givens and Assumptions**
+Givens and Assumptions
+-----------
 
 | Refrigeration capacity | Evaporator temperature | Condenser temperature | Compressor isentropic efficiency |
 |---|---|---|---|
