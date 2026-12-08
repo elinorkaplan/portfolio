@@ -10,12 +10,8 @@ image: /assets/images/truss-header
 imagealt: Line plot titled "Analysis of Standard Functions" showing sin(x), cos(x) and 0.1*tan(x) for x from 0 to 10
 ---
 
-
-A lightweight pedestrian truss bridge across a narrow gorge in Ithaca. The design has to carry pedestrians safely while using as little material as possible.
-
-| Propose a truss configuration | Select material, cross-section and member sizes | Verify the factor of safety | Minimize total weight |
-|---|---|---|---|
-| Rigid, symmetric, straight members with pin joints | Dimensions for every member | At least 2.0 | Without breaking any requirement |
+## Objective
+Propose a lightweight pedestrian truss bridge spanning a narrow gorge in Ithaca, New York, capable of safely supporting pedestrian loads while minimizing total structural weight. The design must use a rigid, symmetric configuration with straight members and pin joints, specify the material, cross-section, and dimensions of every member, while satisfying the following criteria.
 
 ## Requirements
 
