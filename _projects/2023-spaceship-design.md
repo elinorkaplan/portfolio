@@ -1,7 +1,7 @@
 ---
 layout: project
-title: Spaceship Design
-description: Just a spaceship that I designed
+title: Automobile Air-Conditioning System
+description: 
 technologies:
   - SolidWorks
   - Machining
