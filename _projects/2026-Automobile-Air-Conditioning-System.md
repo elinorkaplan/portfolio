@@ -17,8 +17,6 @@ R-1234yf as a replacement refrigerant for R-134a. Here I calculate
 operating pressures, refrigerant state properties, cycle performance,
 and compares the results against the provided R-134a baseline.
 
-Analysis of an automotive vapor-compression refrigeration cycle using R-1234yf as a replacement for R-134a. The program calculates operating pressures, refrigerant state properties, and cycle performance, then compares the results against the provided R-134a baseline.
-
 ## Given
 
 | Parameter | Value |
@@ -36,8 +34,6 @@ Analysis of an automotive vapor-compression refrigeration cycle using R-1234yf a
 - Pressure losses are negligible.
 - Steady-state operation.
 
-## Property Data
-
 R-1234yf properties are taken exclusively from the provided MAE 2210 property tables.
 
 ## Analysis
@@ -49,17 +45,6 @@ R-1234yf properties are taken exclusively from the provided MAE 2210 property ta
 | C | Refrigeration cycle performance |
 | D | Comparison with the R-134a baseline |
 
-## Units
-
-| Quantity | Unit |
-|---|---|
-| Pressure | bar |
-| Temperature | °C |
-| Enthalpy | kJ/kg |
-| Entropy | kJ/(kg·K) |
-| Specific volume | m³/kg |
-| Mass flow rate | kg/s |
-| Power / heat transfer | kW |
 
 Sizing an automotive A/C cycle for R-1234yf and comparing it to the R-134a baseline.
 
