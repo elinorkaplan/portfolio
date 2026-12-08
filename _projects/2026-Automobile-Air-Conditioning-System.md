@@ -4,7 +4,7 @@ title: Automobile Air-Conditioning System
 description: R-134a Baseline and Conversion to R-1234yf
 technologies:
   - "MAE 2210: Thermodynamics"
-  - Machining
+  - State Analysis
 featured: false   # change to true to always show this project on your home page
 image: /assets/images/thermo-header.png
 imagealt: Illustration of a boxy, faceted spacecraft with glowing blue thrusters and portholes, drifting past two moons
@@ -18,7 +18,7 @@ operating pressures, refrigerant state properties, cycle performance,
 and compares the results against the provided R-134a baseline.
 
 ## Given
-|  | Value |
+| Parameter | Value |
 |---|---|
 | Refrigeration capacity | 6.50 kW |
 | Evaporator temperature | 5 °C |
