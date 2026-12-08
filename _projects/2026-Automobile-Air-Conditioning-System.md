@@ -4,10 +4,10 @@ title: Automobile Air-Conditioning System
 description: R-134a Baseline and Conversion to R-1234yf
 technologies:
   - "MAE 2210: Thermodynamics"
-  - State Analysis
+  - Coolant Comparison
 featured: false   # change to true to always show this project on your home page
 image: /assets/images/thermo-header.png
-imagealt: Illustration of a boxy, faceted spacecraft with glowing blue thrusters and portholes, drifting past two moons
+imagealt: 
 ---
 
 Description
