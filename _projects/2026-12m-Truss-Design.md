@@ -95,8 +95,11 @@ With the spreadsheet, I tested different dimensions for the beam designs until t
   
 <section style="margin-bottom:3rem;">
     <h3>3. Accounting for Self-Weight</h3>
+  
 Since all 15 members have the same length, material and cross-sectional area, they all have the same weight.
+  
  <img src="{{ '/assets/images/Statics-6.png' | relative_url }}"
          alt="Spreadsheet Calculating Self-Weights of Equal Sized Members on Joints"
          style="display:block; margin:1rem auto 0; width:100%; height:auto;">
-<p style="font-size:0.85rem; font-style:italic; color:#888; margin-top:0.4rem;">Spreadsheet Calculating Self-Weights of Equal Sized Members on Joints.</p>         
+         
+<p style="font-size:0.85rem; font-style:italic; color:#888; margin-top:0.4rem;">Spreadsheet calculating self-weights on joints of equal sized members.</p>         
