@@ -39,7 +39,7 @@ Executive summary and objectives, Initial sketches and truss geometry, Dimension
 
   <section style="margin-bottom:3rem;">
     <h3>1. Possible Truss Designs</h3>
-    <p>Below are the three candidate trusses, each spanning 12 m. The starred design is a warren bridge that has a 9.0m top and 3.0m members.</p>
+    <p>Below are the three candidate trusses, each spanning 12 m. The starred design is a <strong>warren bridge that has a 9.0m top and 3.0m members</strong>.</p>
     This efficient design is built from equilateral triangles, so every member is 3 m long and every angle is 60°. That gives 15 identical-length members, which makes the geometry and the joint equations simple and lets one cross section be reused throughout.
     <img src="{{ '/assets/images/Statics-1.png' | relative_url }}"
          alt="Possible truss designs with 12 m bottom chords"
@@ -48,7 +48,7 @@ Executive summary and objectives, Initial sketches and truss geometry, Dimension
 
   <section style="margin-bottom:3rem;">
     <h3>2. Finding Member Forces</h3>
-    <p>The 30 kN total load is split between two trusses, giving 15 kN per truss. The method of joints is then used to solve every member force.</p>
+    <p>The 30 kN total load is split between two trusses, giving 15 kN per truss. <strong>The method of joints</strong> is then used to solve every member force.</p>
     
     <img src="{{ '/assets/images/Statics-2.png' | relative_url }}"
          alt="Finding reaction forces and member forces by method of joints"
@@ -59,9 +59,9 @@ Executive summary and objectives, Initial sketches and truss geometry, Dimension
     <h3>3. Material Properties and Minimum Area</h3>
     <p>Structural steel and aluminum are compared. The minimum cross-sectional area that avoids yielding is calculated for each, using a factor of safety of 2.</p>
 
-<p>While buckling was not being considered this assignment and an I-beam would generally offer stronger resistance to uniaxial bending, I opted for a W-beam profile as it provides a more distributed cross-sectional area and overall structural resistance to bending and potential buckling.</p>
+<p>While buckling was not being considered this assignment and an I-beam would generally offer stronger resistance to uniaxial bending, I opted for a <strong>W-beam</strong> as it provides a more distributed cross-sectional area and overall structural resistance to bending and potential buckling.</p>
 
-<p>In terms of material selection, I evaluated both structural steel and aluminum. Structural steel is considered industrial-standard for its high yield strength and stiffness, allowing it to withstand greater applied loads before yielding. But for this assignment, I also evaluated aluminium for its significantly lower density, as minimizing overall structural weight is the primary objective. By comparing the minimum required cross-sectional areas of both materials using a factor of safety of 2, I could evaluate the trade-off between material strength and weight efficiency.</p>
+<p>In terms of material selection, I evaluated both <strong>structural steel and aluminum</strong>. Structural steel is considered industrial-standard for its high yield strength and stiffness, allowing it to withstand greater applied loads before yielding. But for this assignment, I also evaluated aluminium for its significantly lower density, as minimizing overall structural weight is the primary objective. By comparing the minimum required cross-sectional areas of both materials using a factor of safety of 2, I could evaluate the trade-off between material strength and weight efficiency.</p>
 By comparing the minimum required cross-sectional areas of both materials using a factor of safety of 2, I could evaluate the trade-off between material strength and weight efficiency.
     
     <img src="{{ '/assets/images/Statics-3.png' | relative_url }}"
@@ -80,7 +80,7 @@ By comparing the minimum required cross-sectional areas of both materials using 
 
   <section style="margin-bottom:3rem;">
     <h3>5. Beam and Material Comparison</h3>
-    <p>Through a spreadsheet I could compare two W-beam sizes in both steel and aluminum. For every member I calculated stress, factor of safety, deflection and mass.</p>
+    <p>Through a spreadsheet I could compare <strong>two W-beam sizes in both steel and aluminum<strong>. For every member I calculated <strong>stress, factor of safety, deflection and mass</strong>.</p>
     
 <p>The goal is to minimize weight while keeping the factor of safety at or above 2. The comparison was meant to show evaluate two main design alternatives: a smaller, denser, stronger steel section and a larger, noticeably lighter, weaker aluminum, as well as the combinations in-between. <p> 
     
