@@ -39,8 +39,8 @@ Executive summary and objectives, Initial sketches and truss geometry, Dimension
 
   <section style="margin-bottom:3rem;">
     <h3>1. Possible Truss Designs</h3>
-    <p>Three candidate trusses were sketched, each spanning 12 m along the bottom chord. The starred design has a 9 m top chord and 3 m members.</p>
-    The starred design is built from equilateral triangles, so every member is 3 m long and every angle is 60°. That gives 15 identical-length members, which makes the geometry and the joint equations simple and lets one cross section be reused throughout. The other two designs need members of several different lengths and angles.
+    <p>Below are the three candidate trusses, each spanning 12 m. The starred design is a warren bridge that has a 9.0m top and 3.0m members.</p>
+    This efficient design is built from equilateral triangles, so every member is 3 m long and every angle is 60°. That gives 15 identical-length members, which makes the geometry and the joint equations simple and lets one cross section be reused throughout.
     <img src="{{ '/assets/images/Statics-1.png' | relative_url }}"
          alt="Possible truss designs with 12 m bottom chords"
          style="display:block; margin:1rem auto 0;; width:90.8%; height:auto;">
