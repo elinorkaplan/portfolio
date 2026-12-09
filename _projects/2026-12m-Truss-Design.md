@@ -34,8 +34,8 @@ Executive summary and objectives, Initial sketches and truss geometry, Dimension
 
 ## Work
 
-<img src="{{ '/assets/images/statics-1.png' | relative_url }}" alt="Statics 1" style="max-width:100%;">
-<img src="{{ '/assets/images/statics-2.png' | relative_url }}" alt="Statics 2" style="max-width:100%;">
-<img src="{{ '/assets/images/statics-3.png' | relative_url }}" alt="Statics 3" style="max-width:100%;">
-<img src="{{ '/assets/images/statics-4.png' | relative_url }}" alt="Statics 4" style="max-width:100%;">
-<img src="{{ '/assets/images/statics-5.png' | relative_url }}" alt="Statics 5" style="max-width:100%;">
+<img src="{{ '/assets/images/Statics-1.png' | relative_url }}" alt="Statics 1" style="max-width:100%;">
+<img src="{{ '/assets/images/Statics-2.png' | relative_url }}" alt="Statics 2" style="max-width:100%;">
+<img src="{{ '/assets/images/Statics-3.png' | relative_url }}" alt="Statics 3" style="max-width:100%;">
+<img src="{{ '/assets/images/Statics-4.png' | relative_url }}" alt="Statics 4" style="max-width:100%;">
+<img src="{{ '/assets/images/Statics-5.png' | relative_url }}" alt="Statics 5" style="max-width:100%;">
