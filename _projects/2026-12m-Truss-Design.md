@@ -30,7 +30,7 @@ Propose a lightweight pedestrian truss bridge spanning a narrow gorge in Ithaca,
 <p style="font-size:0.85rem; font-style:italic; color:#888; margin-top:0.4rem;">Deflection is checked with the unit-load (virtual work) method.</p>
 
 ## Contents
-Executive summary and objectives, Initial sketches and truss geometry, Dimensioned drawing, Free-body diagrams, Member-force analysis, Material and cross-section selection, stress analysis, Vertical deflection, Total mass, Comparison of design iterations, Final drawing and recommendations
+Executive summary and objectives • Initial sketches and truss geometry • Dimensioned drawing • Free-body diagrams • Member-force analysis • Material and cross-section selection • stress analysis •  Vertical deflection • Total mass • Comparison of design iterations • Final drawing and recommendations
 
 ## Work
 
