@@ -80,9 +80,11 @@ By comparing the minimum required cross-sectional areas of both materials using 
 
   <section style="margin-bottom:3rem;">
     <h3>5. Beam and Material Comparison</h3>
-    <p>A spreadsheet compares two W-beam sizes in both steel and aluminum. For every member it calculates stress, factor of safety, deflection and mass.</p>
+    <p>Through a spreadsheet I could compare two W-beam sizes in both steel and aluminum. For every member I calculated stress, factor of safety, deflection and mass.</p>
     
-    The goal is to minimize weight while keeping the factor of safety at or above 2. The comparison is meant to show that a smaller, denser, stronger steel section and a larger, lighter, weaker aluminum section can reach a similar margin, with the aluminum truss weighing noticeably less. Cells with a factor of safety below 2 are highlighted red, which shows where a combination of beam and material is too small.
+    The goal is to minimize weight while keeping the factor of safety at or above 2. The comparison was meant to show evaluate two main design alernatives: a smaller, denser, stronger steel section and a larger, lighter, weaker aluminum, with the aluminum truss weighing noticeably less. 
+    
+    The cells with a factor of safety (FOS) below 2 are highlighted red, which shows where a combination of beam and material is too small.
     <img src="{{ '/assets/images/Statics-5.png' | relative_url }}"
          alt="Spreadsheet comparing stress, FOS, deflection and mass for each beam and material"
          style="display:block; margin:1rem auto 0; width:100%; height:auto;">
