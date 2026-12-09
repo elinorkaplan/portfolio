@@ -43,7 +43,7 @@ Executive summary and objectives, Initial sketches and truss geometry, Dimension
     </p>The starred design is built from equilateral triangles, so every member is 3 m long and every angle is 60°. That gives 15 identical-length members, which makes the geometry and the joint equations simple and lets one cross section be reused throughout. The other two designs need members of several different lengths and angles.</p>
     <img src="{{ '/assets/images/Statics-1.png' | relative_url }}"
          alt="Possible truss designs with 12 m bottom chords"
-         style="display:block; margin:0 auto; width:90.8%; height:auto;">
+         style="display:block; margin:2rem auto 0;; width:90.8%; height:auto;">
   </section>
 
   <section style="margin-bottom:3rem;">
@@ -52,7 +52,7 @@ Executive summary and objectives, Initial sketches and truss geometry, Dimension
     
     <img src="{{ '/assets/images/Statics-2.png' | relative_url }}"
          alt="Finding reaction forces and member forces by method of joints"
-         style="display:block; margin:0 auto; width:91.3%; height:auto;">
+         style="display:block; margin:2rem auto 0;; width:91.3%; height:auto;">
   </section>
 
   <section style="margin-bottom:3rem;">
@@ -67,7 +67,7 @@ By comparing the minimum required cross-sectional areas of both materials using 
     
     <img src="{{ '/assets/images/Statics-3.png' | relative_url }}"
          alt="Material properties table and minimum area for yielding, steel and aluminum"
-         style="display:block; margin:0 auto; width:100%; height:auto;">
+         style="display:block; margin:2rem auto 0; width:100%; height:auto;">
   </section>
 
   <section style="margin-bottom:3rem;">
@@ -76,7 +76,7 @@ By comparing the minimum required cross-sectional areas of both materials using 
     
     <img src="{{ '/assets/images/Statics-4.png' | relative_url }}"
          alt="Unit-load member forces by method of joints"
-         style="display:block; margin:0 auto; width:95.4%; height:auto;">
+         style="display:block; margin:2rem auto 0; width:95.4%; height:auto;">
   </section>
 
   <section style="margin-bottom:3rem;">
@@ -86,7 +86,7 @@ By comparing the minimum required cross-sectional areas of both materials using 
     </p>The goal is to minimize weight while keeping the factor of safety at or above 2. The comparison is meant to show that a smaller, denser, stronger steel section and a larger, lighter, weaker aluminum section can reach a similar margin, with the aluminum truss weighing noticeably less. Cells with a factor of safety below 2 are highlighted red, which shows where a combination of beam and material is too small.</p>
     <img src="{{ '/assets/images/Statics-5.png' | relative_url }}"
          alt="Spreadsheet comparing stress, FOS, deflection and mass for each beam and material"
-         style="display:block; margin:0 auto; width:100%; height:auto;">
+         style="display:block; margin:2rem auto 0; width:100%; height:auto;">
   </section>
 
 </div>
