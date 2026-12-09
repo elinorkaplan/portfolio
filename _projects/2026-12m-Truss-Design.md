@@ -80,7 +80,7 @@ By comparing the minimum required cross-sectional areas of both materials using 
 
   <section style="margin-bottom:3rem;">
     <h3>5. Beam and Material Comparison</h3>
-    <p>Through a spreadsheet I could compare <strong>two W-beam sizes in both steel and aluminum</strong>. For every member I calculated <strong>stress, factor of safety, deflection and mass</strong>.</p>
+    <p>Through a spreadsheet I could compare two W-beam sizes in both steel and aluminum. For every member I calculated <strong>stress, factor of safety, deflection and mass</strong>.</p>
     
 <p>The goal is to minimize weight while keeping the factor of safety at or above 2. The comparison was meant to show evaluate two main design alternatives: a smaller, denser, stronger steel section and a larger, noticeably lighter, weaker aluminum, as well as the combinations in-between. <p> 
     
