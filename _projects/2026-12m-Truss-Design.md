@@ -82,12 +82,15 @@ By comparing the minimum required cross-sectional areas of both materials using 
     <h3>5. Beam and Material Comparison</h3>
     <p>Through a spreadsheet I could compare two W-beam sizes in both steel and aluminum. For every member I calculated stress, factor of safety, deflection and mass.</p>
     
-<p>The goal is to minimize weight while keeping the factor of safety at or above 2. The comparison was meant to show evaluate two main design alernatives: a smaller, denser, stronger steel section and a larger, lighter, weaker aluminum, with the aluminum truss weighing noticeably less.<p> 
+<p>The goal is to minimize weight while keeping the factor of safety at or above 2. The comparison was meant to show evaluate two main design alternatives: a smaller, denser, stronger steel section and a larger, noticeably lighter, weaker aluminum, as well as the combinations in-between. <p> 
     
 <p>The cells with a factor of safety (FOS) below 2 are highlighted red, which shows where a combination of beam and material is too small.<p>
     <img src="{{ '/assets/images/Statics-5.png' | relative_url }}"
          alt="Spreadsheet comparing stress, FOS, deflection and mass for each beam and material"
          style="display:block; margin:1rem auto 0; width:100%; height:auto;">
+  
+<p>With the spreadsheet, I tested different dimensions for the beam designs until they met the required factor of safety of 2. Both the smaller structural steel W-beam and the larger aluminum W-beam met it, with a minimum factor of safety and deflection maximum of 25mm. However, aluminum offered a significant advantage in terms of weight, with a total mass of the two truss system 127 kg, compared with about 233 kg for steel, which makes it roughly 45% lighter. Since we are going for minimizing weight in this assignment, the larger aluminum W-beam was the more efficient cross-section/material choice.<p>
+  
   </section>
 
 </div>
