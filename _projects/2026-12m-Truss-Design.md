@@ -48,7 +48,7 @@ Executive summary and objectives, Initial sketches and truss geometry, Dimension
   <section style="margin-bottom:3rem;">
     <h3>2. Finding Member Forces</h3>
     <p>The 30 kN total load is split between two trusses, giving 15 kN per truss. The method of joints is then used to solve every member force.</p>
-    Each truss carries 15 kN, which is a distributed load of 1.25 kN/m over 12 m. This gives 7.5 kN reactions at A and B. The distributed load is lumped onto the bottom joints as 1.875 kN at the ends and 3.75 kN at the interior joints. Because the truss is symmetric, only the left half is solved and the rest follows by symmetry. The maximum tension is 7.578 kN in CE and EG, and the maximum compression is 8.660 kN in DF. These two members set the size of the cross section.</p>
+    
     <img src="{{ '/assets/images/Statics-2.png' | relative_url }}"
          alt="Finding reaction forces and member forces by method of joints"
          style="display:block; margin:0 auto; width:61.5%; height:auto;">
