@@ -70,7 +70,7 @@ By comparing the minimum required cross-sectional areas of both materials using 
   </section>
 
   <section style="margin-bottom:3rem;">
-    <h3>4. Unit-Load Analysis</h3>
+    <h3>4. Unit-Load Analysis for Deflection</h3>
     <p>A 1 kN unit load is applied at midspan, joint E, and the member forces are solved again with the method of joints.</p>
     
     <img src="{{ '/assets/images/Statics-4.png' | relative_url }}"
