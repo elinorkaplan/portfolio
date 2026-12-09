@@ -31,3 +31,11 @@ Propose a lightweight pedestrian truss bridge spanning a narrow gorge in Ithaca,
 
 ## Contents
 Executive summary and objectives, Initial sketches and truss geometry, Dimensioned drawing, Free-body diagrams, Member-force analysis, Material and cross-section selection, stress analysis, Vertical deflection, Total mass, Comparison of design iterations, Final drawing and recommendations
+
+## Statics
+
+![Statics 1](assets/images/statics/statics-1.png)
+![Statics 2](assets/images/statics/statics-2.png)
+![Statics 3](assets/images/statics/statics-3.png)
+![Statics 4](assets/images/statics/statics-4.png)
+![Statics 5](assets/images/statics/statics-5.png)
