@@ -85,4 +85,8 @@ By comparing the minimum required cross-sectional areas of both materials using 
     
     The goal is to minimize weight while keeping the factor of safety at or above 2. The comparison is meant to show that a smaller, denser, stronger steel section and a larger, lighter, weaker aluminum section can reach a similar margin, with the aluminum truss weighing noticeably less. Cells with a factor of safety below 2 are highlighted red, which shows where a combination of beam and material is too small.</p>
     <img src="{{ '/assets/images/Statics-5.png' | relative_url }}"
-         alt="Spreadsheet comparing stress, FOS, deflection and mass for each 
+         alt="Spreadsheet comparing stress, FOS, deflection and mass for each beam and material"
+         style="display:block; margin:0 auto; width:100%; height:auto;">
+  </section>
+
+</div>
