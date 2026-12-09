@@ -57,7 +57,7 @@ Executive summary and objectives, Initial sketches and truss geometry, Dimension
   <section style="margin-bottom:3rem;">
     <h3>3. Material Properties and Minimum Area</h3>
     <p>Structural steel and aluminum are compared. The minimum cross-sectional area that avoids yielding is calculated for each, using a factor of safety of 2.</p>
-    The minimum area comes from A = FOS · F / S<sub>y</sub>, using the maximum tension and compression forces from the previous step. Aluminum has a lower yield strength (95 MPa versus 250 MPa), so it needs about 2.6 times more area than steel. It is also much less dense, so the trade-off is a bigger, lighter section against a smaller, heavier one. These areas are only a lower bound, because the real sections are larger to also resist buckling in the compression members.</p>
+    
     <img src="{{ '/assets/images/Statics-3.png' | relative_url }}"
          alt="Material properties table and minimum area for yielding, steel and aluminum"
          style="display:block; margin:0 auto; width:67.4%; height:auto;">
@@ -66,7 +66,7 @@ Executive summary and objectives, Initial sketches and truss geometry, Dimension
   <section style="margin-bottom:3rem;">
     <h3>4. Unit-Load Analysis</h3>
     <p>A 1 kN unit load is applied at midspan, joint E, and the member forces are solved again with the method of joints.</p>
-    These unit-load member forces (f) feed the virtual work formula for deflection, δ = Σ F·f·L / (A·E), where F is the real member force. Midspan is chosen because it is where the largest deflection of a simply supported truss occurs. The largest unit-load forces are 0.866 kN in CE and 1.155 kN in DF, which are the same members that govern the strength check.</p>
+    
     <img src="{{ '/assets/images/Statics-4.png' | relative_url }}"
          alt="Unit-load member forces by method of joints"
          style="display:block; margin:0 auto; width:64.3%; height:auto;">
