@@ -40,7 +40,7 @@ Executive summary and objectives, Initial sketches and truss geometry, Dimension
   <section style="margin-bottom:3rem;">
     <h3>1. Possible Truss Designs</h3>
     <p>Three candidate trusses were sketched, each spanning 12 m along the bottom chord. The starred design has a 9 m top chord and 3 m members.</p>
-    </p>The starred design is built from equilateral triangles, so every member is 3 m long and every angle is 60°. That gives 15 identical-length members, which makes the geometry and the joint equations simple and lets one cross section be reused throughout. The other two designs need members of several different lengths and angles.</p>
+    The starred design is built from equilateral triangles, so every member is 3 m long and every angle is 60°. That gives 15 identical-length members, which makes the geometry and the joint equations simple and lets one cross section be reused throughout. The other two designs need members of several different lengths and angles.
     <img src="{{ '/assets/images/Statics-1.png' | relative_url }}"
          alt="Possible truss designs with 12 m bottom chords"
          style="display:block; margin:2rem auto 0;; width:90.8%; height:auto;">
@@ -59,9 +59,9 @@ Executive summary and objectives, Initial sketches and truss geometry, Dimension
     <h3>3. Material Properties and Minimum Area</h3>
     <p>Structural steel and aluminum are compared. The minimum cross-sectional area that avoids yielding is calculated for each, using a factor of safety of 2.</p>
 
-While buckling was not being considered this assignment and an I-beam would generally offer stronger resistance to uniaxial bending, I opted for a W-beam profile as it provides a more distributed cross-sectional area and overall structural resistance to bending and potential buckling.
+    While buckling was not being considered this assignment and an I-beam would generally offer stronger resistance to uniaxial bending, I opted for a W-beam profile as it provides a more distributed cross-sectional area and overall structural resistance to bending and potential buckling.
 
-In terms of material selection, I evaluated both structural steel and aluminum. Structural steel was considered for its industrial-standard use, high yield strength, and stiffness, allowing it to withstand greater applied loads before yielding. Aluminum was also evaluated because of its significantly lower density, making it an attractive alternative for this assignment, where minimizing overall structural weight is a primary objective. 
+    In terms of material selection, I evaluated both structural steel and aluminum. Structural steel was considered for its industrial-standard use, high yield strength, and stiffness, allowing it to withstand greater applied loads before yielding. Aluminum was also evaluated because of its significantly lower density, making it an attractive alternative for this assignment, where minimizing overall structural weight is a primary objective. 
 
 By comparing the minimum required cross-sectional areas of both materials using a factor of safety of 2, I could evaluate the trade-off between material strength and weight efficiency.
     
@@ -83,7 +83,7 @@ By comparing the minimum required cross-sectional areas of both materials using 
     <h3>5. Beam and Material Comparison</h3>
     <p>A spreadsheet compares two W-beam sizes in both steel and aluminum. For every member it calculates stress, factor of safety, deflection and mass.</p>
     
-    </p>The goal is to minimize weight while keeping the factor of safety at or above 2. The comparison is meant to show that a smaller, denser, stronger steel section and a larger, lighter, weaker aluminum section can reach a similar margin, with the aluminum truss weighing noticeably less. Cells with a factor of safety below 2 are highlighted red, which shows where a combination of beam and material is too small.</p>
+    The goal is to minimize weight while keeping the factor of safety at or above 2. The comparison is meant to show that a smaller, denser, stronger steel section and a larger, lighter, weaker aluminum section can reach a similar margin, with the aluminum truss weighing noticeably less. Cells with a factor of safety below 2 are highlighted red, which shows where a combination of beam and material is too small.
     <img src="{{ '/assets/images/Statics-5.png' | relative_url }}"
          alt="Spreadsheet comparing stress, FOS, deflection and mass for each beam and material"
          style="display:block; margin:2rem auto 0; width:100%; height:auto;">
