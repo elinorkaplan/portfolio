@@ -1,7 +1,7 @@
 ---
 layout: project
 title: Pedestrian Truss Bridge Design
-description: 12 m Truss Design for Material Efficiency, FOS of 2.0
+description: 12-m Truss Design for Material Efficiency, FOS of 2.0
 technologies:
   - Method of Joints
   - Material Analysis
