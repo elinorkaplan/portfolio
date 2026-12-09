@@ -91,6 +91,3 @@ By comparing the minimum required cross-sectional areas of both materials using 
   
 <p>With the spreadsheet, I tested different dimensions for the beam designs until they met the required factor of safety of 2. Both the smaller structural steel W-beam and the larger aluminum W-beam met it, with a minimum factor of safety and deflection maximum of 25mm. However, aluminum offered a significant advantage in terms of weight, with a total mass of the two truss system 127 kg, compared with about 233 kg for steel, which makes it roughly 45% lighter. Since we are going for minimizing weight in this assignment, the larger aluminum W-beam was the more efficient cross-section/material choice.<p>
   
-  </section>
-
-</div>
