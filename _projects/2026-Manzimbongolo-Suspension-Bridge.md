@@ -14,6 +14,7 @@ imagealt: abc
 # Construction Manager | Role & Contributions
 
 ## 1. Role Overview
+
 Working under Engineers in Action (EIA), our project provided a pedestrian bridge connecting more than 1,800 residents, including approximately 700 children, to Ngwane High School, the local clinic, and Kalazwane Market, providing a safe and reliable way to cross the river year-round.
 
 As Construction Manager, my role was to oversee the planning, organization, and coordination of the bridge construction process. My responsibilities spanned both the pre-travel planning phase and on-site construction in Eswatini.
@@ -26,7 +27,7 @@ Before travel, I focused on developing the documents and schedules necessary to 
 
 As a member of the bridge subteam, I contributed to the development of the project's technical documentation while independently managing key construction planning deliverables.
 
-### A. Bridge Subteam Contributions
+### 2.1 Bridge Subteam Contributions
 
 Assisted in preparing three project review call reports:
 
@@ -34,9 +35,9 @@ Assisted in preparing three project review call reports:
 - **Design Report:** Contributed to documenting the proposed bridge design and its technical considerations.
 - **Safety and Construction Report:** Assisted in outlining construction methods, safety considerations, and implementation planning.
 
-### B. Construction Management Deliverables
+### 2.2 Construction Management Deliverables
 
-#### 1. Bill of Quantities (BOQ)
+#### 2.2.1 Bill of Quantities (BOQ)
 
 Developed the Bill of Quantities based on the proposed bridge design, identifying required construction materials and calculating their respective quantities.
 
@@ -44,7 +45,7 @@ Developed the Bill of Quantities based on the proposed bridge design, identifyin
 
 [View Calculations of Bill of Quantities](https://docs.google.com/spreadsheets/d/1GGt1oWEjiBMb7wDi9OlXTJO354Gc8tCQ/edit?usp=sharing)
 
-#### 2. Construction Gantt Chart - Overall Project Schedule
+#### 2.2.2 Construction Gantt Chart – Overall Project Schedule
 
 Developed the project Gantt chart to organize construction activities, establish task durations, and illustrate the sequencing and critical path.
 
@@ -56,15 +57,15 @@ Developed the project Gantt chart to organize construction activities, establish
 
 During the travel and construction phase, my responsibilities shifted from project preparation to active construction management. I focused on daily coordination, communication, task delegation, and maintaining an organized construction process.
 
-### A. Daily Team Coordination
+### 3.1 Daily Team Coordination
 
-#### 1. Morning and Evening Closing Circles
+#### 3.1.1 Morning and Evening Closing Circles
 
 Facilitated morning and evening group meetings to establish daily priorities, communicate updates, review construction progress, discuss challenges, and align the team around project objectives.
 
 <img src="{{ '/assets/images/EIAcircle.jpeg' | relative_url }}" alt="Final Bill of Quantities" style="max-width:100%;">
 
-#### 2. Daily Construction Meetings
+#### 3.1.2 Daily Construction Meetings
 
 Led daily meetings with the mason and student teams to organize and prepare for the following day's construction activities.
 
@@ -77,21 +78,21 @@ These meetings focused on:
 
 <img src="{{ '/assets/images/EIAteam.jpg' | relative_url }}" alt="Final Bill of Quantities" style="max-width:100%;">
 
-### B. Daily Planning & Documentation
+### 3.2 Daily Planning & Documentation
 
-#### 3. Daily Work Plans
+#### 3.2.1 Daily Work Plans
 
 Prepared and filed daily work plans documenting the intended construction activities, assigned responsibilities, required resources, and anticipated progress for each day.
 
 <img src="{{ '/assets/images/EIAworkplans.png' | relative_url }}" alt="Final Bill of Quantities" style="max-width:100%;">
 
-### C. Technical Construction Management
+### 3.3 Technical Construction Management
 
-#### 4. Technical Task Coordination and Delegation
+#### 3.3.1 Technical Task Coordination and Delegation
 
 Coordinated and delegated daily technical construction tasks between the mason and student teams. Worked closely with the construction team to organize work sequences, communicate technical priorities, and ensure that daily activities aligned with the overall construction plan.
 
-#### 5. Construction Progress Monitoring
+#### 3.3.2 Construction Progress Monitoring
 
 Monitored construction progress and compared completed work against the overall project schedule. Identified logistical challenges and coordinated adjustments to daily activities as needed to maintain construction progress.
 
