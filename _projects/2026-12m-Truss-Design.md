@@ -3,7 +3,7 @@ layout: project
 title: Pedestrian Truss Bridge Design
 description: 12-m Truss Design for Material Efficiency, FOS of 2.0
 technologies:
-  - Advances Statics Problem
+  - Advanced Statics Problem
   - Calculations & Analysis
 featured: false   # change to true to always show this project on your home page
 image: /assets/images/truss-header
