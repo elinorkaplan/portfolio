@@ -6,7 +6,7 @@ technologies:
   - Material and Scheduling Reports
   - Technical and Team Coordinator
 featured: True   # change to true to always show this project on your home page
-image: /assets/images/radio-machine-cad.jpg
+image: /assets/images/EIAtitle.jpg
 imagealt: abc
 ---
 
@@ -61,7 +61,7 @@ During the travel and construction phase, my responsibilities shifted from proje
 
 Facilitated morning and evening group meetings to establish daily priorities, communicate updates, review construction progress, discuss challenges, and align the team around project objectives.
 
-<img src="{{ '/assets/images/EIAcircle.png' | relative_url }}" alt="Final Bill of Quantities" style="max-width:100%;">
+<img src="{{ '/assets/images/EIAcircle.jpeg' | relative_url }}" alt="Final Bill of Quantities" style="max-width:100%;">
 
 #### 2. Daily Construction Meetings
 
@@ -74,7 +74,7 @@ These meetings focused on:
 - Identifying material, equipment, and labor requirements.
 - Coordinating the sequence of construction activities.
 
-<img src="{{ '/assets/images/EIAteam.png' | relative_url }}" alt="Final Bill of Quantities" style="max-width:100%;">
+<img src="{{ '/assets/images/EIAteam.jpg' | relative_url }}" alt="Final Bill of Quantities" style="max-width:100%;">
 
 ### B. Daily Planning & Documentation
 
@@ -94,7 +94,7 @@ Coordinated and delegated daily technical construction tasks between the mason a
 
 Monitored construction progress and compared completed work against the overall project schedule. Identified logistical challenges and coordinated adjustments to daily activities as needed to maintain construction progress.
 
-<img src="{{ '/assets/images/EIArebar.png' | relative_url }}" alt="Final Bill of Quantities" style="max-width:100%;">
+<img src="{{ '/assets/images/EIArebar.jpg' | relative_url }}" alt="Final Bill of Quantities" style="max-width:100%;">
 
 ---
 
@@ -118,4 +118,4 @@ My contributions as Construction Manager connected the project's initial plannin
 
 My role focused on translating the proposed bridge design into an organized and executable construction process. Through pre-travel scheduling, material planning, daily team coordination, and on-site task management, I helped establish the structure necessary to coordinate the workforce and guide the project from planning through construction.
 
-<img src="{{ '/assets/images/EIAfinal.png' | relative_url }}" alt="Final Bill of Quantities" style="max-width:100%;">
+<img src="{{ '/assets/images/EIAfinal.jpg' | relative_url }}" alt="Final Bill of Quantities" style="max-width:100%;">
