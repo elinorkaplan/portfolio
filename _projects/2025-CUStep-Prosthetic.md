@@ -5,7 +5,7 @@ description: Project Construction Manager - Cornell Engineers in Action Project 
 technologies:
   - Material and Scheduling Reports
   - Technical and Team Coordinator
-featured: True   # change to true to always show this project on your home page
+featured: true   # change to true to always show this project on your home page
 image: /assets/images/EIAtitle.jpg
 imagealt: abc
 ---
