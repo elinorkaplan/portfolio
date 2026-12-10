@@ -41,7 +41,7 @@ Assisted in preparing three project review call reports:
 
 Developed the Bill of Quantities based on the proposed bridge design, identifying required construction materials and calculating their respective quantities.
 
-<img src="{{ '/assets/images/billofquatities.png' | relative_url }}" alt="Final Bill of Quantities" style="max-width:100%;">
+<img src="{{ '/assets/images/billofquatities.png' | relative_url }}" alt="Final Bill of Quantities" style="width:60%; height:auto;">
 
 [View Calculations of Bill of Quantities](https://docs.google.com/spreadsheets/d/1GGt1oWEjiBMb7wDi9OlXTJO354Gc8tCQ/edit?usp=sharing)
 
