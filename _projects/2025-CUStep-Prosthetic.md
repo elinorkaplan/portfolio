@@ -1,18 +1,15 @@
 ---
 layout: project
-title: 56m Manzimbongolo Suspension Bridge
-description: Project Construction Manager - Cornell Engineers in Action Project Team - Eswatini, Africa
+title: CU Step | Lower Extremity Prosthetic Design
+description: Design History File | Cornell Biomedical Engineering
 technologies:
-  - Material and Scheduling Reports
-  - Technical and Team Coordinator
+  - Engineering Design
+  - Structural Analysis
+  - Marketing
 featured: true   # change to true to always show this project on your home page
 image: /assets/images/Step/title.jpg
 imagealt: abc
 ---
-
-
-# CU Step | Lower Extremity Prosthetic Design
-### Design History File | Cornell Biomedical Engineering
 
 ## 1. Project Overview & My Contributions
 
