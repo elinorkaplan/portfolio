@@ -1,5 +1,5 @@
 ---
-layout: artistportfolio
+layout: artist-portfolio
 title: Artist Portfolio
-permalink: /art-portfolio/
+permalink: /artist-portfolio/
 ---
