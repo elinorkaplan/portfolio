@@ -143,7 +143,7 @@ The resulting optimized thicknesses ranged from **1.78 mm to 2.07 mm**, dependin
 **Thickness Optimization Calculations**
 <!-- Screenshot the equations on page 28 and Table 2 on page 29. Ideally combine them into one image showing the calculation method and final results. -->
 
-<img src="{{ '/assets/images/Step/thicknesstable.png' | relative_url }}" alt="Carbon Fiber Thickness Optimization" style="width:85%; height:auto;">
+<img src="{{ '/assets/images/Step/platetable.png' | relative_url }}" alt="Carbon Fiber Thickness Optimization" style="width:85%; height:auto;">
 
 ### C. Silicone Material Selection
 
