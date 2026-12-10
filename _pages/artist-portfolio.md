@@ -8,7 +8,7 @@ permalink: /artist-portfolio/
 
 <figure class="ap-signature">
   <img src="{{ '/assets/images/signature-piece.jpg' | relative_url }}" alt="Signature piece">
-  <figcaption><em>Title of piece</em>, medium, year</figcaption>
+  <figcaption><em>Bare Essence </em>, Clay, Paint, Patina, 2023</figcaption>
 </figure>
 
 ## Art Education
