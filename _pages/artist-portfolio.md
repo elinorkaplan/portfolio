@@ -7,7 +7,7 @@ permalink: /artist-portfolio/
 # Artist Portfolio
 
 <figure class="ap-signature">
-  <img src="{{ '/assets/images/signature-piece.jpg' | relative_url }}" alt="Signature piece">
+  <img src="{{ '/assets/images/signature-piece.jpg' | relative_url }}" alt="Signature piece" style="width:90%; height:auto;">
   <figcaption><em>Bare Essence</em>, Douglas Anderson Sculpture Garden - Clay, Paint, Patina - 2023</figcaption>
 </figure>
 
