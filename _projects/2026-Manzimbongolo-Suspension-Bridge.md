@@ -43,17 +43,11 @@ Developed the Bill of Quantities based on the proposed bridge design, identifyin
 
 [View Calculations of Bill of Quantities](https://docs.google.com/spreadsheets/d/1GGt1oWEjiBMb7wDi9OlXTJO354Gc8tCQ/edit?usp=sharing)
 
-#### 2. Construction Gantt Chart
+#### 2. Construction Gantt Chart - Overall Project Schedule
 
 Developed the project Gantt chart to organize construction activities, establish task durations, and illustrate the sequencing and dependencies between activities.
 
 <img src="{{ '/assets/images/ganttchart.png' | relative_url }}" alt="Final Bill of Quantities" style="max-width:100%;">
-
-#### 3. Overall Project Schedule
-
-Created an overview schedule outlining the major phases, milestones, and timeline of the entire project. This provided a framework for coordinating activities and tracking progress throughout the project.
-
-![Overall Project Schedule](assets/images/projectschedule.png)
 
 ---
 
@@ -67,7 +61,7 @@ During the travel and construction phase, my responsibilities shifted from proje
 
 Facilitated morning and evening group meetings to establish daily priorities, communicate updates, review construction progress, discuss challenges, and align the team around project objectives.
 
-![Morning and Evening Closing Circles](assets/images/closingcircles.jpg)
+<img src="{{ '/assets/images/EIAcircle.png' | relative_url }}" alt="Final Bill of Quantities" style="max-width:100%;">
 
 #### 2. Daily Construction Meetings
 
@@ -80,7 +74,7 @@ These meetings focused on:
 - Identifying material, equipment, and labor requirements.
 - Coordinating the sequence of construction activities.
 
-![Daily Construction Meetings](assets/images/constructionmeetings.jpg)
+<img src="{{ '/assets/images/EIAteam.png' | relative_url }}" alt="Final Bill of Quantities" style="max-width:100%;">
 
 ### B. Daily Planning & Documentation
 
@@ -88,7 +82,7 @@ These meetings focused on:
 
 Prepared and filed daily work plans documenting the intended construction activities, assigned responsibilities, required resources, and anticipated progress for each day.
 
-![Daily Work Plans](assets/images/dailyworkplans.jpg)
+<img src="{{ '/assets/images/EIAworkplans.png' | relative_url }}" alt="Final Bill of Quantities" style="max-width:100%;">
 
 ### C. Technical Construction Management
 
@@ -100,7 +94,7 @@ Coordinated and delegated daily technical construction tasks between the mason a
 
 Monitored construction progress and compared completed work against the overall project schedule. Identified logistical challenges and coordinated adjustments to daily activities as needed to maintain construction progress.
 
-![On-Site Construction and Coordination](assets/images/sitecoordination.jpg)
+<img src="{{ '/assets/images/EIArebar.png' | relative_url }}" alt="Final Bill of Quantities" style="max-width:100%;">
 
 ---
 
@@ -124,3 +118,4 @@ My contributions as Construction Manager connected the project's initial plannin
 
 My role focused on translating the proposed bridge design into an organized and executable construction process. Through pre-travel scheduling, material planning, daily team coordination, and on-site task management, I helped establish the structure necessary to coordinate the workforce and guide the project from planning through construction.
 
+<img src="{{ '/assets/images/EIAfinal.png' | relative_url }}" alt="Final Bill of Quantities" style="max-width:100%;">
