@@ -47,7 +47,7 @@ Developed the Bill of Quantities based on the proposed bridge design, identifyin
 
 Developed the project Gantt chart to organize construction activities, establish task durations, and illustrate the sequencing and dependencies between activities.
 
-![Construction Gantt Chart](assets/images/ganttchart.png)
+<img src="{{ '/assets/images/ganttchart.png' | relative_url }}" alt="Final Bill of Quantities" style="max-width:100%;">
 
 #### 3. Overall Project Schedule
 
