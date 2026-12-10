@@ -1,7 +1,7 @@
 ---
 layout: project
 title: 56m Manzimbongolo Suspension Bridge
-description: Project Construction Manager - Cornell Engineers in Action Project Team
+description: Project Construction Manager - Cornell Engineers in Action Project Team - Eswatini, Africa
 technologies:
   - Material and Scheduling Reports
   - Technical and Team Coordinator
