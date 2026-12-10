@@ -39,7 +39,7 @@ Assisted in preparing three project review call reports:
 
 Developed the Bill of Quantities based on the proposed bridge design, identifying required construction materials and calculating their respective quantities to support material procurement and construction planning.
 
-![Final Bill of Quantities](assets/images/billofquatities.png)
+![Final Bill of Quantities](<img src="{{ '/assets/images/billofquatities.png' | relative_url }}" alt="Final Bill of Quantities" style="max-width:100%;">)
 [View Calculations of Bill of Quantities (Excel)](assets/Manzimbongolo Suspension BoQ.xlsx)
 
 #### 2. Construction Gantt Chart
