@@ -47,7 +47,7 @@ Executive summary and objectives • Initial sketches and truss geometry • Dim
   </section>
 
   <section style="margin-bottom:3rem;">
-    <h3>2. Finding Member Forces</h3>
+    <h3>2. Finding Member Forces for Initial Design</h3>
     <p>The 30 kN total load is split between two trusses, giving 15 kN per truss. <strong>The method of joints</strong> is then used to solve every member force.</p>
     
     <img src="{{ '/assets/images/Statics-2.png' | relative_url }}"
