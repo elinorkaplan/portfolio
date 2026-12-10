@@ -15,13 +15,13 @@ permalink: /artist-portfolio/
 
 <div class="ap-entry">
   <div class="ap-row">
-    <p><strong>Douglas Anderson School of the Arts,</strong> <em>Sculpture Major, Early Graduate,</em> Jacksonville, FL</p>
+    <p><strong>Douglas Anderson School of the Arts,</strong> 
+      <em>Sculpture Major, Early Graduate,</em> Jacksonville, FL</p>
     <p class="ap-date">May 2024</p>
   </div>
   <p><em>Scholastic Art &amp; Writing Awards: 16 Total Awards | 8 Gold Keys</em></p>
   <ul>
     <li>18 works submitted, exhibited in 5 regional art shows, including the DCPS Extravaganza.</li>
-    <li>Honorable Mention (sculpture), Lowell Milken Unsung Heroes Art and Writing Competition.</li>
     <li>Shadowed and assisted UNF Professor Sheila Goloborotko, M.F.A., leading up to her exhibition at MOCA.</li>
     <li>Member of the National Art Honor Society (NAHS).</li>
   </ul>
