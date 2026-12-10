@@ -1,12 +1,13 @@
 ---
 layout: project
-title: Radio Rendering
-description: 
+title: EIA 2026 Manzimbongolo 56-m Suspension Bridge
+description: Project Construction Manager - Cornell Engineers in Action Project Team
 technologies:
-  - Autodesk Fusion
-featured: false   # change to true to always show this project on your home page
+  - Material and Scheduling Reports
+  - Technical and Team Coordinator
+featured: True   # change to true to always show this project on your home page
 image: /assets/images/radio-machine-cad.jpg
-imagealt: Line-art CAD drawing of a vintage tabletop radio, with four vacuum tubes and a tuning coil mounted above the dial and speaker grilles
+imagealt: abc
 ---
 
 
@@ -39,7 +40,7 @@ Assisted in preparing three project review call reports:
 Developed the Bill of Quantities based on the proposed bridge design, identifying required construction materials and calculating their respective quantities to support material procurement and construction planning.
 
 ![Bill of Quantities](assets/images/billofquantities.png)
-[View Bill of Quantities (Excel)](assets/documents/billofquantities.xlsx)
+[View Bill of Quantities (Excel)](assets/billofquantities.xlsx)
 
 #### 2. Construction Gantt Chart
 
