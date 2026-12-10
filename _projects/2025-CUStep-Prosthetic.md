@@ -21,7 +21,7 @@ My contributions focused on four areas of the project: **Design Criteria, Valida
 
 Together, these contributions helped develop the project beyond an initial prosthetic concept into a comprehensive design proposal considering engineering performance, manufacturability, patient needs, and commercial feasibility.
 
-**Project Documentation:** [View Full Design History File](assets/documents/CUStep_DesignHistoryFile.pdf)
+**Project Documentation:** [View Full Design History File](assets/CUStep_DesignHistoryFile.pdf)
 
 ---
 
@@ -46,7 +46,7 @@ The resulting design combined four primary components:
 - **Silicone Prosthetic Toe:** Restores the appearance of the missing toe while supporting the intended push-off mechanism.
 - **Silicone Straps:** Secure the device to the foot and improve stability.
 
-**[VISUAL 1 – Original vs. Final Design]**
+**Original vs. Final Design**
 <!-- Screenshot the design development or final CAD model. Ideally show the complete device and its individual components. -->
 
 <img src="{{ '/assets/images/Step/finaldesign.png' | relative_url }}" alt="Final CU Step Prosthetic Design" style="width:65%; height:auto;">
@@ -93,7 +93,7 @@ Considered the practical requirements for delivering and maintaining a customize
 - Local repair capabilities and long-term product maintenance.
 - Patient feedback and continued design improvements.
 
-**[VISUAL 2 – Design Criteria / Material Selection]**
+**Design Criteria / Material Selection**
 <!-- Screenshot the Design Criteria section on page 16, particularly the Function paragraph and the breakdown of the product's material layers. -->
 
 <img src="{{ '/assets/images/Step/designcriteria.png' | relative_url }}" alt="CU Step Design Criteria" style="width:75%; height:auto;">
@@ -122,7 +122,7 @@ Using estimated body weight, foot dimensions, and peak walking loads, we calcula
 **[VISUAL 3 – Walking Load Analysis]**
 <!-- Screenshot Table 1, page 27. This table shows the four user groups, body weights, foot areas, peak loads, and walking pressures. -->
 
-<img src="{{ '/assets/images/Step/loadanalysis.png' | relative_url }}" alt="Walking Load Analysis" style="width:85%; height:auto;">
+<img src="{{ '/assets/images/Step/forcetable.png' | relative_url }}" alt="Walking Load Analysis" style="width:85%; height:auto;">
 
 ### B. Carbon Fiber Thickness Optimization
 
@@ -140,10 +140,10 @@ The objective was to determine a plate thickness that would provide sufficient s
 
 The resulting optimized thicknesses ranged from **1.78 mm to 2.07 mm**, depending on the user group.
 
-**[VISUAL 4 – Thickness Optimization Calculations]**
+**Thickness Optimization Calculations**
 <!-- Screenshot the equations on page 28 and Table 2 on page 29. Ideally combine them into one image showing the calculation method and final results. -->
 
-<img src="{{ '/assets/images/Step/thicknessoptimization.png' | relative_url }}" alt="Carbon Fiber Thickness Optimization" style="width:85%; height:auto;">
+<img src="{{ '/assets/images/Step/thicknesstable.png' | relative_url }}" alt="Carbon Fiber Thickness Optimization" style="width:85%; height:auto;">
 
 ### C. Silicone Material Selection
 
@@ -166,10 +166,6 @@ The experimental design included:
 
 The testing framework was designed to evaluate whether the prosthetic could improve movement and better replicate the push-off mechanics of the missing big toe.
 
-**[VISUAL 5 – Experimental Testing Framework]**
-<!-- Screenshot the Experimental Design section on page 30. Capture the control group, experimental group, and three testing conditions. You can also turn this into a simple flowchart. -->
-
-<img src="{{ '/assets/images/Step/experimentaldesign.png' | relative_url }}" alt="Experimental Design and Gait Analysis" style="width:85%; height:auto;">
 
 ### E. Troubleshooting & Quality Control
 
@@ -349,19 +345,13 @@ My four areas of responsibility addressed different stages of the product develo
 | Manufacturing & Assembly | Determined how the device could be fabricated and assembled | Developed a proposed production workflow |
 | Sales & Marketing | Considered the target market and commercial distribution | Established a proposed path to patient access |
 
-### Overall Impact
-
-My contributions helped bridge the gap between biomedical engineering design and real-world product development. Rather than focusing exclusively on the physical prosthetic, I worked across the requirements, validation, production, and commercialization considerations necessary to develop a comprehensive medical device proposal.
-
-This allowed the CU Step project to consider not only what the prosthetic should look like and how it should function, but also how its performance could be evaluated, how it could be produced for individual patients, and how it could ultimately reach the people it was designed to help.
-
 ---
 
 ## 5. Project Documentation
 
 **Full Design History File**
 
-[View Complete CU Step Design History File (PDF)](assets/documents/CUStep_DesignHistoryFile.pdf)
+[View Complete CU Step Design History File (PDF)](assets/CUStep_DesignHistoryFile.pdf)
 
 **Key Sections I Contributed To:**
 
