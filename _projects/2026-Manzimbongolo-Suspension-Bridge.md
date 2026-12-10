@@ -1,6 +1,6 @@
 ---
 layout: project
-title: 56-Meter Manzimbongolo Suspension Bridge
+title: 56m Manzimbongolo Suspension Bridge
 description: Project Construction Manager - Cornell Engineers in Action Project Team
 technologies:
   - Material and Scheduling Reports
