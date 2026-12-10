@@ -5,7 +5,7 @@ description: 12-m Truss Design for Material Efficiency, FOS of 2.0
 technologies:
   - Advanced Statics Problem
   - Calculations & Analysis
-featured: false   # change to true to always show this project on your home page
+featured: true   # change to true to always show this project on your home page
 image: /assets/images/truss-header
 imagealt: Line plot titled "Analysis of Standard Functions" showing sin(x), cos(x) and 0.1*tan(x) for x from 0 to 10
 ---
