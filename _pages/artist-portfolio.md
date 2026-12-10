@@ -83,11 +83,4 @@ permalink: /artist-portfolio/
 
 ## Portfolio
 
-<div class="ap-pdf">
-  <object data="{{ '/assets/Artist-Portfolio.pdf' | relative_url }}" type="application/pdf" width="100%" height="900">
-    <p>Your browser can't display the PDF here.
-      <a href="{{ '/assets/Artist-Portfolio.pdf' | relative_url }}">Open the portfolio PDF</a> instead.</p>
-  </object>
-</div>
-
-<p><a href="{{ '/assets/Artist-Portfolio.pdf' | relative_url }}">Download the portfolio as a PDF</a></p>">Download the portfolio as a PDF</a></p>
+[View my Portfolio]({{ "/assets/portfolio.pdf" | relative_url }})
