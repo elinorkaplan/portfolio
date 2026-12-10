@@ -46,7 +46,7 @@ The resulting design combined four primary components:
 - **Silicone Prosthetic Toe:** Restores the appearance of the missing toe while supporting the intended push-off mechanism.
 - **Silicone Straps:** Secure the device to the foot and improve stability.
 
-**Original vs. Final Design**
+**Final Design Sketch**
 <!-- Screenshot the design development or final CAD model. Ideally show the complete device and its individual components. -->
 
 <img src="{{ '/assets/images/Step/finaldesign.png' | relative_url }}" alt="Final CU Step Prosthetic Design" style="width:65%; height:auto;">
