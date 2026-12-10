@@ -47,6 +47,11 @@
                  href="{{ "/projects/" | relative_url }}">Projects</a>
             </li>
             <li class="nav-item">
+              <a class="nav-link {% if page.url == '/artist-portfolio/' %}active{% endif %}"
+                 {% if page.url == '/artist-portfolio/' %}aria-current="page"{% endif %}
+                 href="{{ "/artist-portfolio/" | relative_url }}">Artist Portfolio</a>
+            </li>
+            <li class="nav-item">
               <a class="nav-link {% if page.url == '/cv/' %}active{% endif %}"
                  {% if page.url == '/cv/' %}aria-current="page"{% endif %}
                  href="{{ "/cv/" | relative_url }}">CV</a>
