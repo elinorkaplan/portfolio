@@ -7,7 +7,7 @@ technologies:
   - Structural Analysis
   - Marketing
 featured: true   # change to true to always show this project on your home page
-image: /assets/images/Step/title.jpg
+image: /assets/images/Step/title.png
 imagealt: abc
 ---
 
