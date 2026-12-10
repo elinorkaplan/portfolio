@@ -14,10 +14,11 @@ imagealt: abc
 # Construction Manager | Role & Contributions
 
 ## 1. Role Overview
+Working under Engineers in Action (EIA), our project provided a pedestrian bridge connecting more than 1,800 residents, including approximately 700 children, to Ngwane High School, the local clinic, and Kalazwane Market, providing a safe and reliable way to cross the river year-round.
 
-As Construction Manager, my role was to oversee the planning, organization, and coordination of the bridge construction process. My responsibilities spanned both the pre-travel planning phase and on-site construction in Ithaca.
+As Construction Manager, my role was to oversee the planning, organization, and coordination of the bridge construction process. My responsibilities spanned both the pre-travel planning phase and on-site construction in Eswatini.
 
-Before travel, I focused on developing the documents and schedules necessary to organize construction. During travel, my role shifted toward daily construction management, coordinating the student and mason teams, delegating technical tasks, and monitoring construction progress.
+Before travel, I focused on developing the documents and schedules necessary to organize construction. During travel, my role shifted toward daily construction management, coordinating the student, mason teams, bridge corps, and rotating group of +450 community volunteers delegating technical tasks, and monitoring construction progress.
 
 ---
 
@@ -37,7 +38,7 @@ Assisted in preparing three project review call reports:
 
 #### 1. Bill of Quantities (BOQ)
 
-Developed the Bill of Quantities based on the proposed bridge design, identifying required construction materials and calculating their respective quantities to support material procurement and construction planning.
+Developed the Bill of Quantities based on the proposed bridge design, identifying required construction materials and calculating their respective quantities.
 
 <img src="{{ '/assets/images/billofquatities.png' | relative_url }}" alt="Final Bill of Quantities" style="max-width:100%;">
 
@@ -45,7 +46,7 @@ Developed the Bill of Quantities based on the proposed bridge design, identifyin
 
 #### 2. Construction Gantt Chart - Overall Project Schedule
 
-Developed the project Gantt chart to organize construction activities, establish task durations, and illustrate the sequencing and dependencies between activities.
+Developed the project Gantt chart to organize construction activities, establish task durations, and illustrate the sequencing and critical path.
 
 <img src="{{ '/assets/images/ganttchart.png' | relative_url }}" alt="Final Bill of Quantities" style="max-width:100%;">
 
