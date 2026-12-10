@@ -6,7 +6,7 @@ technologies:
   - Material and Scheduling Reports
   - Technical and Team Coordinator
 featured: true   # change to true to always show this project on your home page
-image: /assets/images/EIAtitle.jpg
+image: /assets/images/Step/title.jpg
 imagealt: abc
 ---
 
