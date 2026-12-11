@@ -89,4 +89,4 @@ permalink: /artist-portfolio/
 
 ## Portfolio
 
-[View my Portfolio](/assets/portfolio.pdf)
+[View my Portfolio]({{ "/assets/portfolio.pdf" | relative_url }})
