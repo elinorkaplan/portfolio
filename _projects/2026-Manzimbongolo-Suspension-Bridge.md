@@ -90,7 +90,7 @@ Prepared and filed daily work plans documenting the intended construction activi
 
 #### 3.3.1 Technical Task Coordination and Delegation
 
-Coordinated and delegated daily technical construction tasks between the mason and student teams. Worked closely with the construction team to organize work sequences, communicate technical priorities, and ensure that daily activities aligned with the overall construction plan.
+Coordinated and delegated daily technical construction tasks between the masons, student teams, and greater community. Worked closely with the construction team to organize work sequences, communicate technical priorities, and ensure that daily activities aligned with the overall construction plan.
 
 #### 3.3.2 Construction Progress Monitoring
 
