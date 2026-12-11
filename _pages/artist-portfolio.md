@@ -75,12 +75,13 @@ permalink: /artist-portfolio/
 
   <p class="ap-subhead"><strong>Relevant Coursework</strong></p>
   <ul class="ap-courses">
+    <li>Sculpture 1, 2, 3 Honors</li>
     <li>2-D Studio Art 1</li>
-    <li>Sculpture 1, Sculpture 2, Sculpture 3 Honors</li>
-    <li>Art History &amp; Criticism 1, AP Art History</li>
     <li>Drawing 2</li>
     <li>Printmaking 1</li>
     <li>Digital Photography 1</li>
+    <li>Digital Graphic Design</li>
+    <li>Art History &amp; Criticism 1, AP Art History</li>
   </ul>
 </div>
 
