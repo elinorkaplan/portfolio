@@ -28,7 +28,7 @@ permalink: /artist-portfolio/
   </ul>
 
   <p class="ap-subhead"><strong>Scholastic Art &amp; Writing Award Pieces</strong></p>
-  <figcaption>High School Only</figcaption>
+    <em>Sculpture Major, Early Graduate,</em> Jacksonville, FL</p>
   <ul class="ap-awards">
     <li><strong>2022</strong>
       <ul>
