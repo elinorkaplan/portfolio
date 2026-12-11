@@ -12,6 +12,7 @@ imagealt: abc
 ---
 
 ## 1. Project Overview & My Contributions
+<figcaption>Team of 5</figcaption>
 
 CU Step was a biomedical engineering design project focused on developing a customizable prosthetic for individuals with diabetic complications, particularly patients who have undergone a big toe amputation or are at risk of developing Charcot Foot.
 
