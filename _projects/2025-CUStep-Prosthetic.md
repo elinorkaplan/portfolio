@@ -23,7 +23,7 @@ My contributions focused on four areas of the project: **Design Criteria, Valida
 
 Together, these contributions helped develop the project beyond an initial prosthetic concept into a comprehensive design proposal considering engineering performance, manufacturability, patient needs, and commercial feasibility.
 
-**Project Documentation:** [View Full Design History File]({{ "CUStep_DesignHistoryFile.pdf" | relative_url }}) 
+**Project Documentation:** [View Full Design History File]({{ "/assets/CUStep_DesignHistoryFile.pdf" | relative_url }})
 ---
 
 ## 2. Project Background & Design Development
