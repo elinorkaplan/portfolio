@@ -14,7 +14,9 @@ permalink: /cv/
 - **Cornell University**  
   *Bachelor of Science in Mechanical and Aerospace Engineering*  
   Graduation: May, 2029
-
+  
+## References
+- Available upon request 
 
 
 
