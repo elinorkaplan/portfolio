@@ -27,8 +27,8 @@ permalink: /artist-portfolio/
     <li>Member of the National Art Honor Society (NAHS).</li>
   </ul>
 
-  <p class="ap-subhead"><strong>Scholastic Art &amp; Writing Award Pieces</strong></p>
-    <em>Sculpture Major, Early Graduate,</em> Jacksonville, FL</p>
+  <p class="ap-subhead"><strong>Scholastic Art &amp; Writing Award Pieces,</strong></p>
+    <em>High School Only</em> 
   <ul class="ap-awards">
     <li><strong>2022</strong>
       <ul>
