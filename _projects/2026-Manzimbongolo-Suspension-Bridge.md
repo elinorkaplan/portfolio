@@ -29,7 +29,7 @@ As a member of the bridge subteam, I contributed to the development of the proje
 
 ### 2.1 Bridge Subteam Contributions
 
-Assisted in preparing three project review call reports:
+Assisted in preparing three project review call reports, that were present to and reviewed by professional engineers:
 
 - **Concept Definition Report:** Documented the initial project concept, objectives, and proposed approach.
 - **Design Report:** Contributed to documenting the proposed bridge design and its technical considerations.
