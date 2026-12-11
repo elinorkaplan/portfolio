@@ -27,6 +27,17 @@ permalink: /artist-portfolio/
     <li>Member of the National Art Honor Society (NAHS).</li>
   </ul>
 
+<div class="ap-entry">
+  <div class="ap-row">
+    <p><strong>LaVilla School of the Arts,</strong> <em>Sculpture Major,</em> Jacksonville, FL</p>
+    <p class="ap-date">2018-2021</p>
+  </div>
+  <ul>
+    <li>Scholastic Art &amp; Writing Awards: Gold and Silver Keys.</li>
+    <li>Lowell Milken Unsung Heroes Competition: Honorable Mention.</li>
+  </ul>
+</div>
+
   <p class="ap-subhead"><strong>Scholastic Art &amp; Writing Award Pieces,</strong></p>
     <em>High School Only</em> 
   <ul class="ap-awards">
@@ -72,16 +83,7 @@ permalink: /artist-portfolio/
   </ul>
 </div>
 
-<div class="ap-entry">
-  <div class="ap-row">
-    <p><strong>LaVilla School of the Arts,</strong> <em>Sculpture Major,</em> Jacksonville, FL</p>
-    <p class="ap-date">2018-2021</p>
-  </div>
-  <ul>
-    <li>Scholastic Art &amp; Writing Awards: Gold and Silver Keys.</li>
-    <li>Lowell Milken Unsung Heroes Competition: Honorable Mention.</li>
-  </ul>
-</div>
+
 
 ## Portfolio
 
