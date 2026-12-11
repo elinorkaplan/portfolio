@@ -11,8 +11,7 @@ permalink: /cv/
 ---
 
 ## Education
-- **Cornell University** Duffield College of Engineering
-  
+- **Cornell University** - Duffield College of Engineering
   *Bachelor of Science in Mechanical and Aerospace Engineering*  
   Graduation: May, 2029
   
