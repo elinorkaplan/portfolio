@@ -16,7 +16,7 @@ permalink: /cv/
   Expected Graduation: May 2029
 
 - **Douglas Anderson School of the Arts** - Visual Arts, Sculpture Major - Jacksonville, FL  
-  *2024 Salutatorian, Expected 2025 Valedictorian - Early Graduate*  
+  *2024 Salutatorian, Expected 2025 Valedictorian - Early Graduate (Class of 2025)*  
   Graduated: May 2024
 
 ## Links
