@@ -337,7 +337,7 @@ My four areas of responsibility addressed different stages of the product develo
 
 **Full Design History File**
 
-[View Complete CU Step Design History File (PDF)]({{ "/assets/CUStep_DesignHistoryFile.pdf" | relative_url }})
+[View Complete CU Step Design History File (PDF)](/portfolio/assets/CUStep_DesignHistoryFile.pdf)
 
 **Key Sections I Contributed To:**
 
