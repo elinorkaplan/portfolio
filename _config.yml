@@ -11,7 +11,7 @@ title                    : Online Portfolio
 name                     : Elinor Kaplan
 # One line about you. It appears under your name on the home page, and it is
 # what search engines and messaging apps show when someone shares your link.
-Mechanical engineering student at Cornell with interests in biomechatronics and assistive technologies: ""
+description : "Mechanical engineering student at Cornell with interests in biomechatronics and assistive technologies"
 
 # Theme and Style
 theme: jekyll-theme-minimal
