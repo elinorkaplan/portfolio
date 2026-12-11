@@ -344,5 +344,5 @@ My four areas of responsibility addressed different stages of the product develo
 - Design Criteria — Page 16
 - Validation Process — Pages 26–32
 - Manufacturing and Assembly — Pages 40–48
-- Sales and Marketing — Page 49
+- Sales and Marketing — Page 49 
 
