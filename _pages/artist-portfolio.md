@@ -23,7 +23,7 @@ permalink: /artist-portfolio/
   <p><em>Scholastic Art &amp; Writing Awards: 16 Total Awards | 8 Gold Keys</em></p>
   <ul>
     <li>18 works submitted, exhibited in 5 regional art shows, including the DCPS Extravaganza.</li>
-    <li>Shadowed and assisted UNF Professor Sheila Goloborotko, M.F.A., leading up to her exhibition at MOCA.</li>
+    <li>Shadowed and assisted UNF Professor Sheila Goloborotko, M.F.A., leading up to her exhibition at the Museum Of Contemporary Art (MOCA) Jacksonville.</li>
     <li>Member of the National Art Honor Society (NAHS).</li>
   </ul>
 
@@ -67,9 +67,10 @@ permalink: /artist-portfolio/
 
   <p class="ap-subhead"><strong>Exhibitions (2022-2024)</strong></p>
   <ul>
-    <li>DCPS school show</li>
+    <li>Jacksonville Public Library, Scholastics Art and Writing (2018-2024)</li>
     <li>Douglas Anderson in-house show</li>
     <li>DCPS Extravaganza</li>
+    <li>DCPS school show</li>
   </ul>
 
   <p class="ap-subhead"><strong>Relevant Coursework</strong></p>
