@@ -78,25 +78,26 @@ These meetings focused on:
 
 <img src="{{ '/assets/images/EIAteam.jpg' | relative_url }}" alt="Final Bill of Quantities" style="max-width:100%;">
 
-### 3.2 Daily Planning & Documentation
+### 3.2 Technical Construction Management
 
-#### 3.2.1 Daily Work Plans
+#### 3.2.1 Technical Task Coordination and Delegation
+
+Coordinated and delegated daily technical construction tasks between the masons, student teams, and greater community. Worked closely with the construction team to organize work sequences, communicate technical priorities, and ensure that daily activities aligned with the overall construction plan.
+
+#### 3.2.2 Construction Progress Monitoring
+
+Monitored construction progress and compared completed work against the overall project schedule. Identified logistical challenges and coordinated adjustments to daily activities as needed to maintain construction progress.
+
+<img src="{{ '/assets/images/EIArebar.jpg' | relative_url }}" alt="Final Bill of Quantities" style="max-width:100%;">
+
+### 3.3 Daily Planning & Documentation
+
+#### 3.3.1 Daily Work Plans
 
 Prepared and filed daily work plans documenting the intended construction activities, assigned responsibilities, required resources, and anticipated progress for each day.
 
 <img src="{{ '/assets/images/EIAworkplans.png' | relative_url }}" alt="Final Bill of Quantities" style="max-width:100%;">
 
-### 3.3 Technical Construction Management
-
-#### 3.3.1 Technical Task Coordination and Delegation
-
-Coordinated and delegated daily technical construction tasks between the masons, student teams, and greater community. Worked closely with the construction team to organize work sequences, communicate technical priorities, and ensure that daily activities aligned with the overall construction plan.
-
-#### 3.3.2 Construction Progress Monitoring
-
-Monitored construction progress and compared completed work against the overall project schedule. Identified logistical challenges and coordinated adjustments to daily activities as needed to maintain construction progress.
-
-<img src="{{ '/assets/images/EIArebar.jpg' | relative_url }}" alt="Final Bill of Quantities" style="max-width:100%;">
 
 ---
 
