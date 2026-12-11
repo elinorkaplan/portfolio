@@ -211,10 +211,6 @@ The process begins with patient-specific measurements and foot scans.
 - Obtain a 3D scan using a phone-based LiDAR sensor, in-clinic scanning, or mailed home-molding kit.
 - Transfer patient-specific data to the manufacturing facility.
 
-**[VISUAL 6 – Patient Data Collection]**
-<!-- Screenshot or create a simple diagram showing the patient foot scan moving into the digital design/manufacturing process. -->
-
-<img src="{{ '/assets/images/Step/datacollection.png' | relative_url }}" alt="Patient Data Collection Process" style="width:75%; height:auto;">
 
 **STEP 2 – Part Manufacturing**
 
@@ -224,10 +220,6 @@ Each component follows a different fabrication process:
 - **Foam Insole:** Use orthopedic CAD software and CNC cutting to shape the foam according to the patient's foot geometry.
 - **Silicone Components:** Create customized toe and strap molds using 3D printing, followed by silicone casting, curing, and color matching.
 
-**[VISUAL 7 – Component Manufacturing]**
-<!-- Screenshot pages 44–45. Capture the CNC carbon-fiber process, foam insole CAD example, and silicone molding/casting process. -->
-
-<img src="{{ '/assets/images/Step/componentmanufacturing.png' | relative_url }}" alt="Prosthetic Component Manufacturing" style="width:85%; height:auto;">
 
 **STEP 3 – Assembly & Quality Control**
 
@@ -239,10 +231,7 @@ Once all components are manufactured, they are assembled into the final prosthet
 - Complete final inspection and quality checks.
 - Label, package, and prepare the finished prosthetic for distribution.
 
-**[VISUAL 8 – Final Assembly Process]**
-<!-- Screenshot page 46 or create a simple assembly sequence showing the four components coming together. -->
 
-<img src="{{ '/assets/images/Step/assembly.png' | relative_url }}" alt="Prosthetic Assembly Process" style="width:80%; height:auto;">
 
 ### C. Manufacturing Facility & Equipment
 
@@ -326,10 +315,6 @@ The central marketing strategy was to position CU Step as a multifunctional pros
 
 By combining biomechanical support with a realistic appearance, the product aimed to address multiple patient needs through one customized device.
 
-**[VISUAL 9 – Product Positioning & Market Strategy]**
-<!-- Create a simple graphic showing the three product differentiators: Structural Support + Comfort + Realism. You can also screenshot the Sales/Marketing section on page 49. -->
-
-<img src="{{ '/assets/images/Step/marketstrategy.png' | relative_url }}" alt="CU Step Product Positioning" style="width:80%; height:auto;">
 
 ---
 
