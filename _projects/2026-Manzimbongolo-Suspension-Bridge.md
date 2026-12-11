@@ -94,7 +94,7 @@ Monitored construction progress and compared completed work against the overall 
 
 #### 3.3.1 Daily Work Plans
 
-Prepared and filed daily work plans documenting the intended construction activities, assigned responsibilities, required resources, and anticipated and achieved progress for each day.
+Prepared and filed daily work plans documenting the intended construction activities, assigned responsibilities, required resources, and anticipated and achieved progress for each day over the two-month project.
 
 <img src="{{ '/assets/images/EIAworkplans.png' | relative_url }}" alt="Final Bill of Quantities" style="max-width:100%;">
 
