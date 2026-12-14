@@ -54,11 +54,11 @@ The resulting design combined four primary components:
 
 ---
 
-## 3. My Contributions
+### 3. My Contributions
 
 ## 3.1 Design Criteria
 
-**My Contribution:** Establishing the functional, structural, and practical requirements that would guide the prosthetic design.
+Established the functional, structural, and practical requirements that would guide the prosthetic design.
 
 The design criteria established the requirements our device needed to meet to address the limitations of existing prosthetics. The goal was to balance biomechanical support, patient comfort, durability, and realistic appearance.
 
@@ -103,7 +103,7 @@ Considered the practical requirements for delivering and maintaining a customize
 
 ## 3.2 Validation Process
 
-**My Contribution:** Developing the engineering calculations, testing framework, and quality considerations necessary to evaluate whether the proposed design could perform as intended.
+Developed the engineering calculations, testing framework, and quality considerations necessary to evaluate whether the proposed design could perform as intended.
 
 The validation process connected the theoretical design to measurable biomechanical requirements. A major focus was determining the structural properties necessary for the carbon-fiber plate to support walking loads while maintaining the flexibility needed for natural movement.
 
@@ -181,8 +181,6 @@ Key areas included:
 
 These considerations helped establish how the device could be evaluated, maintained, and improved over time.
 
----
-
 ## 3.3 Manufacturing & Assembly Strategy
 
 **My Contribution:** Developing a proposed manufacturing and assembly process that translated the customized prosthetic design into a repeatable production workflow.
@@ -259,8 +257,6 @@ These included:
 - Biocompatibility considerations.
 
 The objective was to establish a manufacturing strategy that could consistently produce customized devices while maintaining product quality and patient safety.
-
----
 
 ## 3.4 Sales & Marketing Strategy
 
