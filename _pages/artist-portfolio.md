@@ -5,6 +5,8 @@ permalink: /artist-portfolio/
 ---
 
 # Artist Portfolio
+[View my Portfolio]({{ "/assets/portfolio.pdf" | relative_url }})
+
 
 <figure class="ap-signature">
   <img src="{{ '/assets/images/signature-piece.jpg' | relative_url }}" alt="Signature piece" style="width:60%; height:auto;">
@@ -86,7 +88,3 @@ permalink: /artist-portfolio/
 </div>
 
 
-
-## Portfolio
-
-[View my Portfolio]({{ "/assets/portfolio.pdf" | relative_url }})
