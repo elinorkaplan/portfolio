@@ -43,7 +43,7 @@ Developed the Bill of Quantities based on the proposed bridge design, identifyin
 
 <img src="{{ '/assets/images/billofquatities.png' | relative_url }}" alt="Final Bill of Quantities" style="width:60%; height:auto;">
 
-[View Calculations of Bill of Quantities](https://docs.google.com/spreadsheets/d/1GGt1oWEjiBMb7wDi9OlXTJO354Gc8tCQ/edit?usp=sharing)
+[View Calculations of Bill of Quantities](https://docs.google.com/spreadsheets/d/16nP-UP2yZTWCYxKfJqbGZWsA8GNG-67D/edit?usp=sharing&ouid=105340261570130252041&rtpof=true&sd=true)
 
 #### 2.2.2 Construction Gantt Chart – Overall Project Schedule
 
