@@ -19,7 +19,7 @@ Working under Engineers in Action (EIA), our project provided a pedestrian bridg
 
 As Construction Manager, my role was to oversee the planning, organization, and coordination of the bridge construction process. My responsibilities spanned both the pre-travel planning phase and on-site construction in Eswatini.
 
-Before travel, I focused on developing the documents and schedules necessary to organize construction. During travel, my role shifted toward daily construction management, coordinating the student, mason teams, bridge corps, and rotating group of +450 community volunteers delegating technical tasks, and monitoring construction progress.
+Before travel, I focused on developing the documents and schedules necessary to organize construction. During travel, my role shifted toward daily construction management, coordinating the university team, mason teams, bridge corps, and rotating group of +450 community volunteers delegating technical tasks, and monitoring construction progress.
 
 ---
 
