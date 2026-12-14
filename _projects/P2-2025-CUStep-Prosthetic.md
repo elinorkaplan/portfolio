@@ -50,7 +50,7 @@ The resulting design combined four primary components:
 **Final Design Sketch**
 <!-- Screenshot the design development or final CAD model. Ideally show the complete device and its individual components. -->
 
-<img src="{{ '/assets/images/Step/finaldesign.png' | relative_url }}" alt="Final CU Step Prosthetic Design" style="width:65%; height:auto;">
+<img src="{{ '/assets/images/Step/finaldesign.png' | relative_url }}" alt="Final CU Step Prosthetic Design" style="width:100%; height:auto;">
 
 ---
 
