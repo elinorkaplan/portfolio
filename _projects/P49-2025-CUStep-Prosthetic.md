@@ -314,22 +314,8 @@ The central marketing strategy was to position CU Step as a multifunctional pros
 By combining biomechanical support with a realistic appearance, the product aimed to address multiple patient needs through one customized device.
 
 
----
 
-## 4. How My Contributions Connected to the Full Project
-
-My four areas of responsibility addressed different stages of the product development process. Together, they helped connect the initial medical problem to a proposed product that could be evaluated, manufactured, and brought to market.
-
-| My Contribution | Role Within the Project | Result |
-|---|---|---|
-| Design Criteria | Defined what the prosthetic needed to accomplish | Established functional and practical design requirements |
-| Validation Process | Evaluated structural requirements and proposed testing methods | Established a framework for measuring performance |
-| Manufacturing & Assembly | Determined how the device could be fabricated and assembled | Developed a proposed production workflow |
-| Sales & Marketing | Considered the target market and commercial distribution | Established a proposed path to patient access |
-
----
-
-## 5. Project Documentation
+## 4. Project Documentation
 
 **Full Design History File**
 
