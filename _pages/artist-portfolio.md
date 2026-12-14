@@ -5,7 +5,8 @@ permalink: /artist-portfolio/
 ---
 
 # Artist Portfolio
-[View my Portfolio]({{ "/assets/portfolio.pdf" | relative_url }})
+
+<a class="btn" href="{{ '/assets/portfolio.pdf' | relative_url }}" target="_blank" rel="noopener">View my Portfolio ↗</a>
 
 
 <figure class="ap-signature">
