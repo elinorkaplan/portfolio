@@ -61,7 +61,7 @@ Executive summary and objectives • Initial sketches and truss geometry • Dim
 
 <p>While buckling was not being considered this assignment and an I-beam would generally offer stronger resistance to uniaxial bending, I opted for a <strong>W-beam</strong> as it provides a more distributed cross-sectional area and overall structural resistance to bending and potential buckling.</p>
 
-<p>In terms of material selection, I evaluated both <strong>structural steel and aluminum</strong>. Structural steel is considered industrial-standard for its high yield strength and stiffness, allowing it to withstand greater applied loads before yielding. But for this assignment, I also evaluated aluminium for its significantly lower density, as minimizing overall structural weight is the primary objective. By comparing the minimum required cross-sectional areas of both materials using a factor of safety of 2, I could evaluate the trade-off between material strength and weight efficiency.</p>
+<p>In terms of material selection, I evaluated both <strong>structural steel and aluminum</strong>. Structural steel is considered industrial-standard for its high yield strength and stiffness, allowing it to withstand greater applied loads before yielding. But for this assignment, I also evaluated aluminium for its significantly lower density, as minimizing overall structural weight is the primary objective. </p>
 By comparing the minimum required cross-sectional areas of both materials using a factor of safety of 2, I could evaluate the trade-off between material strength and weight efficiency.
     
     <img src="{{ '/assets/images/Statics-3.png' | relative_url }}"
