@@ -3,9 +3,9 @@ layout: project
 title: CU Step | Lower Extremity Prosthetic Design
 description: Design History File | Cornell Biomedical Engineering
 technologies:
-  - Engineering Design
+  - Technical Design
   - Structural Analysis
-  - Marketing
+  - Marketing & Manufacturing Strategy
 featured: true   # change to true to always show this project on your home page
 image: /assets/images/Step/title.png
 imagealt: abc
@@ -97,7 +97,7 @@ Considered the practical requirements for delivering and maintaining a customize
 **Design Criteria / Material Selection**
 <!-- Screenshot the Design Criteria section on page 16, particularly the Function paragraph and the breakdown of the product's material layers. -->
 
-<img src="{{ '/assets/images/Step/designcriteria.png' | relative_url }}" alt="CU Step Design Criteria" style="width:75%; height:auto;">
+<img src="{{ '/assets/images/Step/designcriteria.png' | relative_url }}" alt="CU Step Design Criteria" style="width:100%; height:auto;">
 
 ---
 
@@ -120,10 +120,10 @@ The analysis considered four representative user groups:
 
 Using estimated body weight, foot dimensions, and peak walking loads, we calculated the forces and pressures the prosthetic would need to support.
 
-**[VISUAL 3 – Walking Load Analysis]**
+**Walking Load Analysis**
 <!-- Screenshot Table 1, page 27. This table shows the four user groups, body weights, foot areas, peak loads, and walking pressures. -->
 
-<img src="{{ '/assets/images/Step/forcetable.png' | relative_url }}" alt="Walking Load Analysis" style="width:85%; height:auto;">
+<img src="{{ '/assets/images/Step/forcetable.png' | relative_url }}" alt="Walking Load Analysis" style="width:100%; height:auto;">
 
 ### B. Carbon Fiber Thickness Optimization
 
@@ -144,7 +144,7 @@ The resulting optimized thicknesses ranged from **1.78 mm to 2.07 mm**, dependin
 **Thickness Optimization Calculations**
 <!-- Screenshot the equations on page 28 and Table 2 on page 29. Ideally combine them into one image showing the calculation method and final results. -->
 
-<img src="{{ '/assets/images/Step/platetable.png' | relative_url }}" alt="Carbon Fiber Thickness Optimization" style="width:85%; height:auto;">
+<img src="{{ '/assets/images/Step/platetable.png' | relative_url }}" alt="Carbon Fiber Thickness Optimization" style="width:100%; height:auto;">
 
 ### C. Silicone Material Selection
 
