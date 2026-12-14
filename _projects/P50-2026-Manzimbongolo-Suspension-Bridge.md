@@ -57,15 +57,27 @@ Developed the project Gantt chart to organize construction activities, establish
 
 During the travel and construction phase, my responsibilities shifted from project preparation to active construction management. I focused on daily coordination, communication, task delegation, and maintaining an organized construction process.
 
-### 3.1 Daily Team Coordination
+### 3.2 Technical Construction Management
 
-#### 3.1.1 Morning and Evening Closing Circles
+#### 3.1.1 Technical Task Coordination and Delegation
+
+Coordinated and delegated daily technical construction tasks between the masons, student teams, and greater community. Worked closely with the construction team to organize work sequences, communicate technical priorities, and ensure that daily activities aligned with the overall construction plan.
+
+#### 3.1.2 Construction Progress Monitoring
+
+Monitored construction progress and compared completed work against the overall project schedule. Identified logistical challenges and coordinated adjustments to daily activities as needed to maintain construction progress.
+
+<img src="{{ '/assets/images/EIArebar.jpg' | relative_url }}" alt="Final Bill of Quantities" style="max-width:100%;">
+
+### 3.2 Daily Team Coordination
+
+#### 3.2.1 Morning and Evening Closing Circles
 
 Facilitated morning and evening group meetings to establish daily priorities, communicate updates, review construction progress, discuss challenges, and align the team around project objectives.
 
 <img src="{{ '/assets/images/EIAcircle.jpeg' | relative_url }}" alt="Final Bill of Quantities" style="max-width:100%;">
 
-#### 3.1.2 Daily Construction Meetings
+#### 3.2.2 Daily Construction Meetings
 
 Led daily meetings with the mason and student teams to organize and prepare for the following day's construction activities.
 
@@ -77,18 +89,6 @@ These meetings focused on:
 - Coordinating the sequence of construction activities.
 
 <img src="{{ '/assets/images/EIAteam.jpg' | relative_url }}" alt="Final Bill of Quantities" style="max-width:100%;">
-
-### 3.2 Technical Construction Management
-
-#### 3.2.1 Technical Task Coordination and Delegation
-
-Coordinated and delegated daily technical construction tasks between the masons, student teams, and greater community. Worked closely with the construction team to organize work sequences, communicate technical priorities, and ensure that daily activities aligned with the overall construction plan.
-
-#### 3.2.2 Construction Progress Monitoring
-
-Monitored construction progress and compared completed work against the overall project schedule. Identified logistical challenges and coordinated adjustments to daily activities as needed to maintain construction progress.
-
-<img src="{{ '/assets/images/EIArebar.jpg' | relative_url }}" alt="Final Bill of Quantities" style="max-width:100%;">
 
 ### 3.3 Daily Planning & Documentation
 
