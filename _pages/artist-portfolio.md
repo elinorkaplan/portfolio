@@ -4,6 +4,12 @@ title: Artist Portfolio
 permalink: /artist-portfolio/
 ---
 
+<style>
+  h1 { margin-bottom: 0.25rem; }
+  h1 + p { margin-top: 0; }
+  .btn { padding-left: 0; }
+</style>
+
 # Artist Portfolio
 
 <a class="btn" href="{{ '/assets/portfolio.pdf' | relative_url }}" target="_blank" rel="noopener">View my Portfolio ↗</a>
